@@ -2,7 +2,7 @@
   "schema_version": 1,
   "generated_utc": "2026-11-11T21:43:04Z",
   "source": "Reconciled review candidate: 2026-11-11 certified 17,926-record baseline plus 62 parent-index-confirmed additions; no full live recrawl",
-  "record_count": 18160,
+  "record_count": 18159,
   "records": [
     {
       "title": "$ Guitar",
@@ -7575,24 +7575,6 @@
       "path": "Sketches/aliens/astral-galexic-version-2.html",
       "search_text": "astral galexic re 015621 re 015621 sketches drawings aliens alien heads https ronenglish archive github io ron english sketches aliens sketches aliens astral galexic version 2 html",
       "search_id": "RE015621RE015621"
-    },
-    {
-      "title": "Astro Atlas",
-      "work_id": "RE-015583",
-      "work_ids": [
-        "RE-015583"
-      ],
-      "work_id_status": "valid",
-      "section": "Sketches & Drawings",
-      "category": "Aliens",
-      "series": "Astro",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "",
-      "url": "https://ronenglish-archive.github.io/ron-english-sketches-aliens/Sketches/aliens/astro-atlas.html",
-      "repository": "ron-english-sketches-aliens",
-      "path": "Sketches/aliens/astro-atlas.html",
-      "search_text": "astro atlas re 015583 re 015583 sketches drawings aliens astro https ronenglish archive github io ron english sketches aliens sketches aliens astro atlas html",
-      "search_id": "RE015583RE015583"
     },
     {
       "title": "Astro Back",
