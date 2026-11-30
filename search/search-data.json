@@ -21672,24 +21672,7 @@
       "search_text": "cafeteria lady grin front and side re 012713 re 012713 sketches drawings grins humans https ronenglish archive github io ron english sketches grins sketches grins works re 012713 cafeteria lady grin front and side html",
       "search_id": "RE012713RE012713"
     },
-    {
-      "title": "Caged Calf",
-      "work_id": "RE-001164",
-      "work_ids": [
-        "RE-001164"
-      ],
-      "work_id_status": "valid",
-      "section": "Paintings",
-      "category": "Paintings",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "2013",
-      "url": "https://ronenglish-archive.github.io/ron-english-paintings-2010s/detail/paintings/2010s/2013/Caged-Calf.html",
-      "repository": "ron-english-paintings-2010s",
-      "path": "detail/paintings/2010s/2013/Caged-Calf.html",
-      "search_text": "caged calf re 001164 re 001164 paintings paintings 2013 https ronenglish archive github io ron english paintings 2010s detail paintings 2010s 2013 caged calf html",
-      "search_id": "RE001164RE001164"
-    },
+    {"title":"Caged Calf","work_id":"RE-001164","work_ids":["RE-001164"],"work_id_status":"valid","section":"Paintings","category":"Paintings","series":"","hierarchy_source":"live_logical_navigation","year":"2012","url":"https://ronenglish-archive.github.io/ron-english-paintings-2010s/detail/paintings/2010s/2013/Caged-Calf.html","repository":"ron-english-paintings-2010s","path":"detail/paintings/2010s/2013/Caged-Calf.html","search_text":"caged calf re 001164 re 001164 paintings paintings 2012 https ronenglish archive github io ron english paintings 2010s detail paintings 2010s 2013 caged calf html","search_id":"RE001164RE001164"},
     {
       "title": "Cairene Cosmos",
       "work_id": "RE-015606",
