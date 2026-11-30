@@ -308964,24 +308964,7 @@
       "search_text": "urban bigfoot re 001262 re 001262 paintings paintings 2014 https ronenglish archive github io ron english paintings 2010s detail paintings 2010s 2014 urban bigfoot html",
       "search_id": "RE001262RE001262"
     },
-    {
-      "title": "Urban Bigfoot",
-      "work_id": "RE-011970",
-      "work_ids": [
-        "RE-011970"
-      ],
-      "work_id_status": "valid",
-      "section": "Murals",
-      "category": "Murals",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-murals/murals/urban-bigfoot-2010.html",
-      "repository": "ron-english-murals",
-      "path": "murals/urban-bigfoot-2010.html",
-      "search_text": "urban bigfoot re 011970 re 011970 murals murals 2010 https ronenglish archive github io ron english murals murals urban bigfoot 2010 html",
-      "search_id": "RE011970RE011970"
-    },
+    {"title":"Urban Bigfoot","work_id":"RE-011970","work_ids":["RE-011970"],"work_id_status":"valid","section":"Murals","category":"Murals","series":"","hierarchy_source":"live_logical_navigation","year":"2013","url":"https://ronenglish-archive.github.io/ron-english-murals/murals/urban-bigfoot-2010.html","repository":"ron-english-murals","path":"murals/urban-bigfoot-2010.html","search_text":"urban bigfoot re 011970 re 011970 murals murals 2013 https ronenglish archive github io ron english murals murals urban bigfoot 2010 html","search_id":"RE011970RE011970"},
     {
       "title": "Urban Bigfoot",
       "work_id": "RE-012053",
