@@ -255627,24 +255627,7 @@
       "search_text": "no answer re 015587 re 015587 sketches drawings aliens alien characters https ronenglish archive github io ron english sketches aliens sketches aliens no answer html",
       "search_id": "RE015587RE015587"
     },
-    {
-      "title": "No Brain No Pain",
-      "work_id": "RE-011885",
-      "work_ids": [
-        "RE-011885"
-      ],
-      "work_id_status": "valid",
-      "section": "Billboards",
-      "category": "Billboards",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "",
-      "url": "https://ronenglish-archive.github.io/ron-english-billboards/billboards/no-brain-no-pain.html",
-      "repository": "ron-english-billboards",
-      "path": "billboards/no-brain-no-pain.html",
-      "search_text": "no brain no pain re 011885 re 011885 billboards billboards https ronenglish archive github io ron english billboards billboards no brain no pain html",
-      "search_id": "RE011885RE011885"
-    },
+    {"title":"No Brain No Pain","work_id":"RE-011885","work_ids":["RE-011885"],"work_id_status":"valid","section":"Billboards","category":"Billboards","series":"","hierarchy_source":"live_logical_navigation","year":"2016","url":"https://ronenglish-archive.github.io/ron-english-billboards/billboards/no-brain-no-pain.html","repository":"ron-english-billboards","path":"billboards/no-brain-no-pain.html","search_text":"no brain no pain re 011885 re 011885 billboards billboards 2016 https ronenglish archive github io ron english billboards billboards no brain no pain html","search_id":"RE011885RE011885"},
     {
       "title": "No Ears Sketch 1",
       "work_id": "RE-013781",
