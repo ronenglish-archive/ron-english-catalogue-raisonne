@@ -13907,26 +13907,7 @@
       "search_text": "big hero mc re 015155 re 015155 comic book covers comic book covers 2026 https ronenglish archive github io ron english comic book covers detail comic book covers mc big hero html",
       "search_id": "RE015155RE015155"
     },
-    {
-      "title": "Big Mac and Fries",
-      "work_id": "RE-000165-A / RE-000165-B / RE-000165-C",
-      "work_ids": [
-        "RE-000165-A",
-        "RE-000165-B",
-        "RE-000165-C"
-      ],
-      "work_id_status": "valid",
-      "section": "Paintings",
-      "category": "Paintings",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "1993",
-      "url": "https://ronenglish-archive.github.io/ron-english-paintings-1990s/detail/paintings/1990s/1993/Big-Mac-and-Fries.html",
-      "repository": "ron-english-paintings-1990s",
-      "path": "detail/paintings/1990s/1993/Big-Mac-and-Fries.html",
-      "search_text": "big mac and fries re 000165 a re 000165 b re 000165 c re 000165 a re 000165 b re 000165 c paintings paintings 1993 https ronenglish archive github io ron english paintings 1990s detail paintings 1990s 1993 big mac and fries html",
-      "search_id": "RE000165ARE000165BRE000165CRE000165ARE000165BRE000165C"
-    },
+    {"title":"Big Mac and Fries","work_id":"RE-000165-A / RE-000165-B / RE-000165-C","work_ids":["RE-000165-A","RE-000165-B","RE-000165-C"],"work_id_status":"valid","section":"Paintings","category":"Paintings","series":"","hierarchy_source":"live_logical_navigation","year":"1992","url":"https://ronenglish-archive.github.io/ron-english-paintings-1990s/detail/paintings/1990s/1993/Big-Mac-and-Fries.html","repository":"ron-english-paintings-1990s","path":"detail/paintings/1990s/1993/Big-Mac-and-Fries.html","search_text":"big mac and fries re 000165 a re 000165 b re 000165 c re 000165 a re 000165 b re 000165 c paintings paintings 1992 https ronenglish archive github io ron english paintings 1990s detail paintings 1990s 1993 big mac and fries html","search_id":"RE000165ARE000165BRE000165CRE000165ARE000165BRE000165C"},
     {
       "title": "Big Red Temper Tot",
       "work_id": "RE-001521",
@@ -67099,27 +67080,7 @@
       "search_text": "in the future everyone will be dead for fifteen minutes re 001772 re 001772 sketches drawings early works art is a horrible waste of the imagination 1980 https ronenglish archive github io ron english sketches and drawings sketches early works late 1980s works re 001772 html",
       "search_id": "RE001772RE001772"
     },
-    {
-      "title": "In the Future, Everyone Will Be Dead for 15 Minutes",
-      "work_id": "RE-000203A / RE-000203B / RE-000203C / RE-000203D",
-      "work_ids": [
-        "RE-000203A",
-        "RE-000203B",
-        "RE-000203C",
-        "RE-000203D"
-      ],
-      "work_id_status": "valid",
-      "section": "Paintings",
-      "category": "Paintings",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "1989",
-      "url": "https://ronenglish-archive.github.io/ron-english-paintings-1980s/detail/paintings/1980s/1989/In-the-Future-Everyone-Will-Be-Dead-for-15-Minutes.html",
-      "repository": "ron-english-paintings-1980s",
-      "path": "detail/paintings/1980s/1989/In-the-Future-Everyone-Will-Be-Dead-for-15-Minutes.html",
-      "search_text": "in the future everyone will be dead for 15 minutes re 000203a re 000203b re 000203c re 000203d re 000203a re 000203b re 000203c re 000203d paintings paintings 1989 https ronenglish archive github io ron english paintings 1980s detail paintings 1980s 1989 in the future everyone will be dead for 15 minutes html",
-      "search_id": "RE000203ARE000203BRE000203CRE000203DRE000203ARE000203BRE000203CRE000203D"
-    },
+    {"title":"In the Future, Everyone Will Be Dead for 15 Minutes","work_id":"RE-000203-A / RE-000203-B / RE-000203-C / RE-000203-D","work_ids":["RE-000203-A","RE-000203-B","RE-000203-C","RE-000203-D"],"work_id_status":"valid","section":"Paintings","category":"Paintings","series":"","hierarchy_source":"live_logical_navigation","year":"1990","url":"https://ronenglish-archive.github.io/ron-english-paintings-1980s/detail/paintings/1980s/1989/In-the-Future-Everyone-Will-Be-Dead-for-15-Minutes.html","repository":"ron-english-paintings-1980s","path":"detail/paintings/1980s/1989/In-the-Future-Everyone-Will-Be-Dead-for-15-Minutes.html","search_text":"in the future everyone will be dead for 15 minutes re 000203 a re 000203 b re 000203 c re 000203 d re 000203 a re 000203 b re 000203 c re 000203 d paintings paintings 1990 https ronenglish archive github io ron english paintings 1980s detail paintings 1980s 1989 in the future everyone will be dead for 15 minutes html","search_id":"RE000203ARE000203BRE000203CRE000203DRE000203ARE000203BRE000203CRE000203D"},
     {
       "title": "In Your Mind's Eye",
       "work_id": "RE-011851",
@@ -299614,24 +299575,7 @@
       "search_text": "the new world order re 000093 re 000093 paintings paintings 1990 https ronenglish archive github io ron english paintings 1990s detail paintings 1990s 1990 the new world order html",
       "search_id": "RE000093RE000093"
     },
-    {
-      "title": "The New World Order, NYC",
-      "work_id": "RE-011883",
-      "work_ids": [
-        "RE-011883"
-      ],
-      "work_id_status": "valid",
-      "section": "Billboards",
-      "category": "Billboards",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "1990",
-      "url": "https://ronenglish-archive.github.io/ron-english-billboards/billboards/new-world-order-nyc-1990.html",
-      "repository": "ron-english-billboards",
-      "path": "billboards/new-world-order-nyc-1990.html",
-      "search_text": "the new world order nyc re 011883 re 011883 billboards billboards 1990 https ronenglish archive github io ron english billboards billboards new world order nyc 1990 html",
-      "search_id": "RE011883RE011883"
-    },
+    {"title":"The New World Order, NYC","work_id":"RE-011883","work_ids":["RE-011883"],"work_id_status":"valid","section":"Billboards","category":"Billboards","series":"","hierarchy_source":"live_logical_navigation","year":"1991","url":"https://ronenglish-archive.github.io/ron-english-billboards/billboards/new-world-order-nyc-1990.html","repository":"ron-english-billboards","path":"billboards/new-world-order-nyc-1990.html","search_text":"the new world order nyc re 011883 re 011883 billboards billboards 1991 https ronenglish archive github io ron english billboards billboards new world order nyc 1990 html","search_id":"RE011883RE011883"},
     {
       "title": "The Newly Enlightened",
       "work_id": "RE-013867",
