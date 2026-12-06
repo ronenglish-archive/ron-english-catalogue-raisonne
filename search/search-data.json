@@ -2,7 +2,7 @@
   "schema_version": 1,
   "generated_utc": "2026-11-11T21:43:04Z",
   "source": "Reconciled review candidate: 2026-11-11 certified 17,926-record baseline plus 62 parent-index-confirmed additions; no full live recrawl",
-  "record_count": 18329,
+  "record_count": 18332,
   "records": [
     {
       "title": "$ Guitar",
@@ -270265,24 +270265,7 @@
       "search_text": "ravelbless calluconcious re 015728 re 015728 sketches drawings aliens alien heads https ronenglish archive github io ron english sketches aliens sketches aliens groups ravelbless calluconcious also known as tee festlich html",
       "search_id": "RE015728RE015728"
     },
-    {
-      "title": "Rayban",
-      "work_id": "RE-011902",
-      "work_ids": [
-        "RE-011902"
-      ],
-      "work_id_status": "valid",
-      "section": "Billboards",
-      "category": "Billboards",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "",
-      "url": "https://ronenglish-archive.github.io/ron-english-billboards/billboards/rayban.html",
-      "repository": "ron-english-billboards",
-      "path": "billboards/rayban.html",
-      "search_text": "rayban re 011902 re 011902 billboards billboards https ronenglish archive github io ron english billboards billboards rayban html",
-      "search_id": "RE011902RE011902"
-    },
+    {"title":"Ray-Ban Extraterrestrial Opificer","work_id":"RE-011902","work_ids":["RE-011902"],"work_id_status":"valid","section":"Billboards","category":"Billboards","series":"","hierarchy_source":"live_logical_navigation","year":"","url":"https://ronenglish-archive.github.io/ron-english-billboards/billboards/rayban.html","repository":"ron-english-billboards","path":"billboards/rayban.html","search_text":"ray ban extraterrestrial opificer re 011902 re 011902 billboards billboards https ronenglish archive github io ron english billboards billboards rayban html","search_id":"RE011902RE011902"},
     {
       "title": "RE",
       "work_id": "RE-014148",
@@ -320516,6 +320499,9 @@
     {"title":"Thoughts open brains","work_id":"RE-017701","work_ids":["RE-017701"],"work_id_status":"valid","section":"Sketches & Drawings","category":"Words & Phrases","series":"","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"","url":"https://ronenglish-archive.github.io/ron-english-sketches-and-drawings/Sketches/words-and-phrases/works/re-017701.html","repository":"ron-english-sketches-and-drawings","path":"Sketches/words-and-phrases/works/re-017701.html","search_text":"thoughts open brains re 017701 re 017701 sketches drawings words phrases https ronenglish archive github io ron english sketches and drawings sketches words and phrases works re 017701 html","search_id":"RE017701RE017701"},
     {"title":"Thunderballs 2","work_id":"RE-017679","work_ids":["RE-017679"],"work_id_status":"valid","section":"Sketches & Drawings","category":"Words & Phrases","series":"","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"","url":"https://ronenglish-archive.github.io/ron-english-sketches-and-drawings/Sketches/words-and-phrases/works/re-017679.html","repository":"ron-english-sketches-and-drawings","path":"Sketches/words-and-phrases/works/re-017679.html","search_text":"thunderballs 2 re 017679 re 017679 sketches drawings words phrases https ronenglish archive github io ron english sketches and drawings sketches words and phrases works re 017679 html","search_id":"RE017679RE017679"},
     {"title":"Urban Bigfoot 2","work_id":"RE-017702","work_ids":["RE-017702"],"work_id_status":"valid","section":"Sketches & Drawings","category":"Words & Phrases","series":"","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"","url":"https://ronenglish-archive.github.io/ron-english-sketches-and-drawings/Sketches/words-and-phrases/works/re-017702.html","repository":"ron-english-sketches-and-drawings","path":"Sketches/words-and-phrases/works/re-017702.html","search_text":"urban bigfoot 2 re 017702 re 017702 sketches drawings words phrases https ronenglish archive github io ron english sketches and drawings sketches words and phrases works re 017702 html","search_id":"RE017702RE017702"},
-    {"title":"Where is my comic","work_id":"RE-017703","work_ids":["RE-017703"],"work_id_status":"valid","section":"Sketches & Drawings","category":"Words & Phrases","series":"","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"","url":"https://ronenglish-archive.github.io/ron-english-sketches-and-drawings/Sketches/words-and-phrases/works/re-017703.html","repository":"ron-english-sketches-and-drawings","path":"Sketches/words-and-phrases/works/re-017703.html","search_text":"where is my comic re 017703 re 017703 sketches drawings words phrases https ronenglish archive github io ron english sketches and drawings sketches words and phrases works re 017703 html","search_id":"RE017703RE017703"}
+    {"title":"Where is my comic","work_id":"RE-017703","work_ids":["RE-017703"],"work_id_status":"valid","section":"Sketches & Drawings","category":"Words & Phrases","series":"","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"","url":"https://ronenglish-archive.github.io/ron-english-sketches-and-drawings/Sketches/words-and-phrases/works/re-017703.html","repository":"ron-english-sketches-and-drawings","path":"Sketches/words-and-phrases/works/re-017703.html","search_text":"where is my comic re 017703 re 017703 sketches drawings words phrases https ronenglish archive github io ron english sketches and drawings sketches words and phrases works re 017703 html","search_id":"RE017703RE017703"},
+    {"title":"Palestine","work_id":"RE-017670","work_ids":["RE-017670"],"work_id_status":"valid","section":"Billboards","category":"Billboards","series":"","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"2007","url":"https://ronenglish-archive.github.io/ron-english-billboards/billboards/palestine.html","repository":"ron-english-billboards","path":"billboards/palestine.html","search_text":"palestine re 017670 re 017670 billboards billboards 2007 https ronenglish archive github io ron english billboards billboards palestine html","search_id":"RE017670RE017670"},
+    {"title":"King of the Jews, Version 3","work_id":"RE-017677","work_ids":["RE-017677"],"work_id_status":"valid","section":"Billboards","category":"Billboards","series":"","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"","url":"https://ronenglish-archive.github.io/ron-english-billboards/billboards/king-of-the-jews-version-3.html","repository":"ron-english-billboards","path":"billboards/king-of-the-jews-version-3.html","search_text":"king of the jews version 3 re 017677 re 017677 billboards billboards https ronenglish archive github io ron english billboards billboards king of the jews version 3 html","search_id":"RE017677RE017677"},
+    {"title":"De-Education Camp","work_id":"RE-017707","work_ids":["RE-017707"],"work_id_status":"valid","section":"Billboards","category":"Billboards","series":"","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"2008","url":"https://ronenglish-archive.github.io/ron-english-billboards/billboards/de-education-camp.html","repository":"ron-english-billboards","path":"billboards/de-education-camp.html","search_text":"de education camp re 017707 re 017707 billboards billboards 2008 https ronenglish archive github io ron english billboards billboards de education camp html","search_id":"RE017707RE017707"}
   ]
 }
