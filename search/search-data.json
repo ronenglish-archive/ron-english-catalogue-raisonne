@@ -47583,24 +47583,7 @@
       "search_text": "fashion moda re 011958 re 011958 murals murals 1988 https ronenglish archive github io ron english murals murals fashion moda 1988 html",
       "search_id": "RE011958RE011958"
     },
-    {
-      "title": "Fat & 50",
-      "work_id": "RE-011831",
-      "work_ids": [
-        "RE-011831"
-      ],
-      "work_id_status": "valid",
-      "section": "Billboards",
-      "category": "Billboards",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "",
-      "url": "https://ronenglish-archive.github.io/ron-english-billboards/billboards/fat-and-50.html",
-      "repository": "ron-english-billboards",
-      "path": "billboards/fat-and-50.html",
-      "search_text": "fat 50 re 011831 re 011831 billboards billboards https ronenglish archive github io ron english billboards billboards fat and 50 html",
-      "search_id": "RE011831RE011831"
-    },
+    {"title":"Fat & 50","work_id":"RE-011831","work_ids":["RE-011831"],"work_id_status":"valid","section":"Billboards","category":"Billboards","series":"","hierarchy_source":"live_logical_navigation","year":"2005","url":"https://ronenglish-archive.github.io/ron-english-billboards/billboards/fat-and-50.html","repository":"ron-english-billboards","path":"billboards/fat-and-50.html","search_text":"fat 50 re 011831 re 011831 billboards billboards 2005 https ronenglish archive github io ron english billboards billboards fat and 50 html","search_id":"RE011831RE011831"},
     {
       "title": "Fat Bart",
       "work_id": "RE-015933",
