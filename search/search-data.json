@@ -57533,25 +57533,7 @@
       "search_text": "grand theft grin re 001681 re 001681 paintings paintings 2024 https ronenglish archive github io ron english paintings 2020s detail paintings 2020s 2024 grand theft grin html",
       "search_id": "RE001681RE001681"
     },
-    {
-      "title": "Grandmother's Eyes",
-      "work_id": "RE-000030A / RE-000030B",
-      "work_ids": [
-        "RE-000030A",
-        "RE-000030B"
-      ],
-      "work_id_status": "valid",
-      "section": "Paintings",
-      "category": "Paintings",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "1986",
-      "url": "https://ronenglish-archive.github.io/ron-english-paintings-1980s/detail/paintings/1980s/1986/Grandmothers-Eyes.html",
-      "repository": "ron-english-paintings-1980s",
-      "path": "detail/paintings/1980s/1986/Grandmothers-Eyes.html",
-      "search_text": "grandmother s eyes re 000030a re 000030b re 000030a re 000030b paintings paintings 1986 https ronenglish archive github io ron english paintings 1980s detail paintings 1980s 1986 grandmothers eyes html",
-      "search_id": "RE000030ARE000030BRE000030ARE000030B"
-    },
+    {"title":"Grandmother's Eyes","work_id":"RE-000030A / RE-000030B","work_ids":["RE-000030A","RE-000030B"],"work_id_status":"valid","section":"Paintings","category":"Paintings","series":"","hierarchy_source":"live_logical_navigation","year":"1985","url":"https://ronenglish-archive.github.io/ron-english-paintings-1980s/detail/paintings/1980s/1986/Grandmothers-Eyes.html","repository":"ron-english-paintings-1980s","path":"detail/paintings/1980s/1986/Grandmothers-Eyes.html","search_text":"grandmother s eyes re 000030a re 000030b re 000030a re 000030b paintings paintings 1985 https ronenglish archive github io ron english paintings 1980s detail paintings 1980s 1986 grandmothers eyes html","search_id":"RE000030ARE000030BRE000030ARE000030B"},
     {
       "title": "Grant McDonald",
       "work_id": "RE-014108",
@@ -62288,24 +62270,7 @@
       "search_text": "handcuffs for fat uncle sam re 013530 re 013530 sketches drawings objects jewelry accessories https ronenglish archive github io ron english sketches objects sketches objects wearables and accessories jewelry and accessories handcuffs for fat uncle sam index html",
       "search_id": "RE013530RE013530"
     },
-    {
-      "title": "Hand-Eye Coordination",
-      "work_id": "RE-000032",
-      "work_ids": [
-        "RE-000032"
-      ],
-      "work_id_status": "valid",
-      "section": "Paintings",
-      "category": "Paintings",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "1986",
-      "url": "https://ronenglish-archive.github.io/ron-english-paintings-1980s/detail/paintings/1980s/1986/Hand-Eye-Coordination.html",
-      "repository": "ron-english-paintings-1980s",
-      "path": "detail/paintings/1980s/1986/Hand-Eye-Coordination.html",
-      "search_text": "hand eye coordination re 000032 re 000032 paintings paintings 1986 https ronenglish archive github io ron english paintings 1980s detail paintings 1980s 1986 hand eye coordination html",
-      "search_id": "RE000032RE000032"
-    },
+    {"title":"Hand-Eye Coordination","work_id":"RE-000032","work_ids":["RE-000032"],"work_id_status":"valid","section":"Paintings","category":"Paintings","series":"","hierarchy_source":"live_logical_navigation","year":"1985","url":"https://ronenglish-archive.github.io/ron-english-paintings-1980s/detail/paintings/1980s/1986/Hand-Eye-Coordination.html","repository":"ron-english-paintings-1980s","path":"detail/paintings/1980s/1986/Hand-Eye-Coordination.html","search_text":"hand eye coordination re 000032 re 000032 paintings paintings 1985 https ronenglish archive github io ron english paintings 1980s detail paintings 1980s 1986 hand eye coordination html","search_id":"RE000032RE000032"},
     {
       "title": "Handy",
       "work_id": "RE-014664",
