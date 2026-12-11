@@ -2,7 +2,7 @@
   "schema_version": 1,
   "generated_utc": "2026-11-11T21:43:04Z",
   "source": "Reconciled review candidate: 2026-11-11 certified 17,926-record baseline plus 62 parent-index-confirmed additions; no full live recrawl",
-  "record_count": 18398,
+  "record_count": 18397,
   "records": [
     {
       "title": "$ Guitar",
@@ -1412,10 +1412,10 @@
       "category": "Warholesque",
       "series": "Warholesque",
       "year": "2008",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Abraham-Obama.html",
+      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Abraham-Obama-Variant-7.html",
       "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Abraham-Obama.html",
-      "search_text": "abraham obama variant 7 re 011572 warholesque warholesque warholesque 2008 https ronenglish archive github io ron english warholesque paintings warholesque warholesque abraham obama html",
+      "path": "paintings/Warholesque/Warholesque-Abraham-Obama-Variant-7.html",
+      "search_text": "abraham obama variant 7 re 011572 warholesque warholesque warholesque 2008 https ronenglish archive github io ron english warholesque paintings warholesque warholesque abraham obama variant 7 html",
       "search_id": "RE011572"
     },
     {
@@ -18973,25 +18973,7 @@
       "search_text": "brown eyed wolf boy re 001025 re 001025 paintings paintings 2011 https ronenglish archive github io ron english paintings 2010s detail paintings 2010s 2011 brown eyed wolf boy html",
       "search_id": "RE001025RE001025"
     },
-    {
-      "title": "Bruce Lee",
-      "work_id": "RE-012355 / RE-012371",
-      "work_ids": [
-        "RE-012355",
-        "RE-012371"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Bruce-Lee.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Bruce-Lee.html",
-      "search_text": "bruce lee re 012355 re 012371 re 012355 re 012371 warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque bruce lee html",
-      "search_id": "RE012355RE012371RE012355RE012371"
-    },
+    
     {
       "title": "Bruce Lee - Variant 1",
       "work_id": "RE-011550",
@@ -28981,25 +28963,7 @@
       "search_text": "comic slash re 000961 re 000961 paintings paintings 2010 https ronenglish archive github io ron english paintings 2010s detail paintings 2010s 2010 comic slash html",
       "search_id": "RE000961RE000961"
     },
-    {
-      "title": "Comic Sunflower",
-      "work_id": "RE-012372 / RE-012414",
-      "work_ids": [
-        "RE-012372",
-        "RE-012414"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Comic-Sunflower.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Comic-Sunflower.html",
-      "search_text": "comic sunflower re 012372 re 012414 re 012372 re 012414 warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque comic sunflower html",
-      "search_id": "RE012372RE012414RE012372RE012414"
-    },
+    
     {
       "title": "Comic Sunflower - Variant 1",
       "work_id": "RE-011507",
@@ -30681,10 +30645,10 @@
       "series": "Count Calorie",
       "hierarchy_source": "live_logical_navigation",
       "year": "",
-      "url": "https://ronenglish-archive.github.io/ron-english-sketches-cereal-killers/Sketches/cereal-killers/count-calorie/count-calorie-torso/index.html",
+      "url": "https://ronenglish-archive.github.io/ron-english-sketches-cereal-killers/Sketches/cereal-killers/count-calorie/groups/count-calorie-turnaround/count-calorie-flourish-version-3.html",
       "repository": "ron-english-sketches-cereal-killers",
-      "path": "Sketches/cereal-killers/count-calorie/count-calorie-torso/index.html",
-      "search_text": "count calorie excited re 013381 re 013381 sketches drawings cereal killers count calorie https ronenglish archive github io ron english sketches cereal killers sketches cereal killers count calorie count calorie torso index html",
+      "path": "Sketches/cereal-killers/count-calorie/groups/count-calorie-turnaround/count-calorie-flourish-version-3.html",
+      "search_text": "count calorie excited re 013381 re 013381 sketches drawings cereal killers count calorie https ronenglish archive github io ron english sketches cereal killers sketches cereal killers count calorie groups count calorie turnaround count calorie flourish version 3 html",
       "search_id": "RE013381RE013381"
     },
     {
@@ -30735,10 +30699,10 @@
       "series": "Count Calorie",
       "hierarchy_source": "live_logical_navigation",
       "year": "",
-      "url": "https://ronenglish-archive.github.io/ron-english-sketches-cereal-killers/Sketches/cereal-killers/count-calorie/groups/count-calorie-turnaround/count-calorie-flourish-version-3.html",
+      "url": "https://ronenglish-archive.github.io/ron-english-sketches-cereal-killers/Sketches/cereal-killers/count-calorie/count-calorie-torso/index.html",
       "repository": "ron-english-sketches-cereal-killers",
-      "path": "Sketches/cereal-killers/count-calorie/groups/count-calorie-turnaround/count-calorie-flourish-version-3.html",
-      "search_text": "count calorie front re 012582 re 012582 sketches drawings cereal killers count calorie https ronenglish archive github io ron english sketches cereal killers sketches cereal killers count calorie groups count calorie turnaround count calorie flourish version 3 html",
+      "path": "Sketches/cereal-killers/count-calorie/count-calorie-torso/index.html",
+      "search_text": "count calorie front re 012582 re 012582 sketches drawings cereal killers count calorie https ronenglish archive github io ron english sketches cereal killers sketches cereal killers count calorie count calorie torso index html",
       "search_id": "RE012582RE012582"
     },
     {
@@ -319600,6 +319564,7 @@
     {"title":"Shapes of Love","work_id":"RE-017772","work_ids":["RE-017772"],"work_id_status":"valid","section":"Sketches & Drawings","category":"Early Works","series":"Late 1980s","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"","url":"https://ronenglish-archive.github.io/ron-english-sketches-and-drawings/Sketches/early-works/late-1980s/works/re-017772.html","repository":"ron-english-sketches-and-drawings","path":"Sketches/early-works/late-1980s/works/re-017772.html","search_text":"shapes of love re 017772 re 017772 sketches drawings early works late 1980s https ronenglish archive github io ron english sketches and drawings sketches early works late 1980s works re 017772 html","search_id":"RE017772RE017772"},
     {"title":"You Are Not Here \u2013 Reynosa","work_id":"RE-017773","work_ids":["RE-017773"],"work_id_status":"valid","section":"Billboards","category":"Billboards","series":"","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"2011","url":"https://ronenglish-archive.github.io/ron-english-billboards/billboards/you-are-not-here-reynosa.html","repository":"ron-english-billboards","path":"billboards/you-are-not-here-reynosa.html","search_text":"you are not here reynosa re 017773 re 017773 billboards billboards 2011 https ronenglish archive github io ron english billboards billboards you are not here reynosa html","search_id":"RE017773RE017773"},
     {"title":"Poultry Rex","work_id":"RE-017717","work_ids":["RE-017717"],"work_id_status":"valid","section":"Billboards","category":"Billboards","series":"","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"2012","url":"https://ronenglish-archive.github.io/ron-english-billboards/billboards/poultry-rex.html","repository":"ron-english-billboards","path":"billboards/poultry-rex.html","search_text":"poultry rex re 017717 re 017717 billboards billboards 2012 https ronenglish archive github io ron english billboards billboards poultry rex html","search_id":"RE017717RE017717"},
-    {"title":"Nuart \u2013 Interior Murals","work_id":"RE-017718","work_ids":["RE-017718"],"work_id_status":"valid","section":"Murals","category":"Murals","series":"","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"2012","url":"https://ronenglish-archive.github.io/ron-english-murals/murals/nuart-interior-2012.html","repository":"ron-english-murals","path":"murals/nuart-interior-2012.html","search_text":"nuart interior murals re 017718 re 017718 murals murals 2012 https ronenglish archive github io ron english murals murals nuart interior 2012 html","search_id":"RE017718RE017718"}
+    {"title":"Nuart \u2013 Interior Murals","work_id":"RE-017718","work_ids":["RE-017718"],"work_id_status":"valid","section":"Murals","category":"Murals","series":"","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"2012","url":"https://ronenglish-archive.github.io/ron-english-murals/murals/nuart-interior-2012.html","repository":"ron-english-murals","path":"murals/nuart-interior-2012.html","search_text":"nuart interior murals re 017718 re 017718 murals murals 2012 https ronenglish archive github io ron english murals murals nuart interior 2012 html","search_id":"RE017718RE017718"},
+    {"title":"Marilyn Three Quarters - Variant 107","work_id":"RE-017719","work_ids":["RE-017719"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2005","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Three-Quarters-Variant-107.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Three-Quarters-Variant-107.html","search_text":"marilyn three quarters variant 107 re 017719 warholesque warholesque warholesque 2005 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn three quarters variant 107 html","search_id":"RE017719"}
   ]
 }
