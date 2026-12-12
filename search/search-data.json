@@ -2,7 +2,7 @@
   "schema_version": 1,
   "generated_utc": "2026-11-11T21:43:04Z",
   "source": "Reconciled review candidate: 2026-11-11 certified 17,926-record baseline plus 62 parent-index-confirmed additions; no full live recrawl",
-  "record_count": 18397,
+  "record_count": 18400,
   "records": [
     {
       "title": "$ Guitar",
@@ -31210,567 +31210,39 @@
       "search_text": "cowgirl betty re 000458 re 000458 paintings paintings 2001 https ronenglish archive github io ron english paintings 2000s detail paintings 2000s 2001 cowgirl betty html",
       "search_id": "RE000458RE000458"
     },
-    {
-      "title": "Cowgirl Bikini - Variant 1",
-      "work_id": "RE-011474",
-      "work_ids": [
-        "RE-011474"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 1 re 011474 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011474"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 10",
-      "work_id": "RE-011483",
-      "work_ids": [
-        "RE-011483"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 10 re 011483 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011483"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 11",
-      "work_id": "RE-011484",
-      "work_ids": [
-        "RE-011484"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 11 re 011484 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011484"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 12",
-      "work_id": "RE-011485",
-      "work_ids": [
-        "RE-011485"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 12 re 011485 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011485"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 13",
-      "work_id": "RE-011486",
-      "work_ids": [
-        "RE-011486"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 13 re 011486 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011486"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 14",
-      "work_id": "RE-011487",
-      "work_ids": [
-        "RE-011487"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 14 re 011487 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011487"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 15",
-      "work_id": "RE-011488",
-      "work_ids": [
-        "RE-011488"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 15 re 011488 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011488"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 16",
-      "work_id": "RE-011489",
-      "work_ids": [
-        "RE-011489"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 16 re 011489 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011489"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 17",
-      "work_id": "RE-011490",
-      "work_ids": [
-        "RE-011490"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 17 re 011490 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011490"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 18",
-      "work_id": "RE-011491",
-      "work_ids": [
-        "RE-011491"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 18 re 011491 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011491"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 19",
-      "work_id": "RE-011492",
-      "work_ids": [
-        "RE-011492"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 19 re 011492 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011492"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 2",
-      "work_id": "RE-011475",
-      "work_ids": [
-        "RE-011475"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 2 re 011475 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011475"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 20",
-      "work_id": "RE-011493",
-      "work_ids": [
-        "RE-011493"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 20 re 011493 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011493"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 21",
-      "work_id": "RE-011494",
-      "work_ids": [
-        "RE-011494"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 21 re 011494 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011494"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 22",
-      "work_id": "RE-011495",
-      "work_ids": [
-        "RE-011495"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 22 re 011495 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011495"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 23",
-      "work_id": "RE-011496",
-      "work_ids": [
-        "RE-011496"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 23 re 011496 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011496"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 24",
-      "work_id": "RE-011497",
-      "work_ids": [
-        "RE-011497"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 24 re 011497 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011497"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 25",
-      "work_id": "RE-011498",
-      "work_ids": [
-        "RE-011498"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 25 re 011498 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011498"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 26",
-      "work_id": "RE-011499",
-      "work_ids": [
-        "RE-011499"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 26 re 011499 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011499"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 27",
-      "work_id": "RE-011500",
-      "work_ids": [
-        "RE-011500"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 27 re 011500 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011500"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 28",
-      "work_id": "RE-011501",
-      "work_ids": [
-        "RE-011501"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 28 re 011501 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011501"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 29",
-      "work_id": "RE-011502",
-      "work_ids": [
-        "RE-011502"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 29 re 011502 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011502"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 3",
-      "work_id": "RE-011476",
-      "work_ids": [
-        "RE-011476"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 3 re 011476 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011476"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 30",
-      "work_id": "RE-011503",
-      "work_ids": [
-        "RE-011503"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 30 re 011503 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011503"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 31",
-      "work_id": "RE-011504",
-      "work_ids": [
-        "RE-011504"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 31 re 011504 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011504"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 32",
-      "work_id": "RE-011505",
-      "work_ids": [
-        "RE-011505"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 32 re 011505 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011505"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 33",
-      "work_id": "RE-011506",
-      "work_ids": [
-        "RE-011506"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 33 re 011506 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011506"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 4",
-      "work_id": "RE-011477",
-      "work_ids": [
-        "RE-011477"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 4 re 011477 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011477"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 5",
-      "work_id": "RE-011478",
-      "work_ids": [
-        "RE-011478"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 5 re 011478 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011478"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 6",
-      "work_id": "RE-011479",
-      "work_ids": [
-        "RE-011479"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 6 re 011479 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011479"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 7",
-      "work_id": "RE-011480",
-      "work_ids": [
-        "RE-011480"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 7 re 011480 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011480"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 8",
-      "work_id": "RE-011481",
-      "work_ids": [
-        "RE-011481"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 8 re 011481 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011481"
-    },
-    {
-      "title": "Cowgirl Bikini - Variant 9",
-      "work_id": "RE-011482",
-      "work_ids": [
-        "RE-011482"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2007",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Cowgirl-Bikini.html",
-      "search_text": "cowgirl bikini variant 9 re 011482 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html",
-      "search_id": "RE011482"
-    },
+    {"title":"Cowgirl Bikini - Variant 1","work_id":"RE-011474","work_ids":["RE-011474"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 1 re 011474 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011474"},
+    {"title":"Cowgirl Bikini - Variant 10","work_id":"RE-011483","work_ids":["RE-011483"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 10 re 011483 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011483"},
+    {"title":"Cowgirl Bikini - Variant 11","work_id":"RE-011484","work_ids":["RE-011484"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 11 re 011484 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011484"},
+    {"title":"Cowgirl Bikini - Variant 12","work_id":"RE-011485","work_ids":["RE-011485"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 12 re 011485 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011485"},
+    {"title":"Cowgirl Bikini - Variant 13","work_id":"RE-011486","work_ids":["RE-011486"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 13 re 011486 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011486"},
+    {"title":"Cowgirl Bikini - Variant 14","work_id":"RE-011487","work_ids":["RE-011487"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 14 re 011487 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011487"},
+    {"title":"Cowgirl Bikini - Variant 15","work_id":"RE-011488","work_ids":["RE-011488"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 15 re 011488 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011488"},
+    {"title":"Cowgirl Bikini - Variant 16","work_id":"RE-011489","work_ids":["RE-011489"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 16 re 011489 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011489"},
+    {"title":"Cowgirl Bikini - Variant 17","work_id":"RE-011490","work_ids":["RE-011490"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 17 re 011490 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011490"},
+    {"title":"Cowgirl Bikini - Variant 18","work_id":"RE-011491","work_ids":["RE-011491"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 18 re 011491 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011491"},
+    {"title":"Cowgirl Bikini - Variant 19","work_id":"RE-011492","work_ids":["RE-011492"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 19 re 011492 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011492"},
+    {"title":"Cowgirl Bikini - Variant 2","work_id":"RE-011475","work_ids":["RE-011475"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 2 re 011475 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011475"},
+    {"title":"Cowgirl Bikini - Variant 20","work_id":"RE-011493","work_ids":["RE-011493"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 20 re 011493 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011493"},
+    {"title":"Cowgirl Bikini - Variant 21","work_id":"RE-011494","work_ids":["RE-011494"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 21 re 011494 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011494"},
+    {"title":"Cowgirl Bikini - Variant 22","work_id":"RE-011495","work_ids":["RE-011495"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 22 re 011495 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011495"},
+    {"title":"Cowgirl Bikini - Variant 23","work_id":"RE-011496","work_ids":["RE-011496"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 23 re 011496 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011496"},
+    {"title":"Cowgirl Bikini - Variant 24","work_id":"RE-011497","work_ids":["RE-011497"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 24 re 011497 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011497"},
+    {"title":"Cowgirl Bikini - Variant 25","work_id":"RE-011498","work_ids":["RE-011498"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 25 re 011498 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011498"},
+    {"title":"Cowgirl Bikini - Variant 26","work_id":"RE-011499","work_ids":["RE-011499"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 26 re 011499 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011499"},
+    {"title":"Cowgirl Bikini - Variant 27","work_id":"RE-011500","work_ids":["RE-011500"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 27 re 011500 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011500"},
+    {"title":"Cowgirl Bikini - Variant 28","work_id":"RE-011501","work_ids":["RE-011501"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 28 re 011501 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011501"},
+    {"title":"Cowgirl Bikini - Variant 29","work_id":"RE-011502","work_ids":["RE-011502"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 29 re 011502 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011502"},
+    {"title":"Cowgirl Bikini - Variant 3","work_id":"RE-011476","work_ids":["RE-011476"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 3 re 011476 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011476"},
+    {"title":"Cowgirl Bikini - Variant 30","work_id":"RE-011503","work_ids":["RE-011503"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 30 re 011503 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011503"},
+    {"title":"Cowgirl Bikini - Variant 31","work_id":"RE-011504","work_ids":["RE-011504"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 31 re 011504 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011504"},
+    {"title":"Cowgirl Bikini - Variant 32","work_id":"RE-011505","work_ids":["RE-011505"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 32 re 011505 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011505"},
+    {"title":"Cowgirl Bikini - Variant 33","work_id":"RE-011506","work_ids":["RE-011506"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 33 re 011506 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011506"},
+    {"title":"Cowgirl Bikini - Variant 4","work_id":"RE-011477","work_ids":["RE-011477"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 4 re 011477 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011477"},
+    {"title":"Cowgirl Bikini - Variant 5","work_id":"RE-011478","work_ids":["RE-011478"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 5 re 011478 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011478"},
+    {"title":"Cowgirl Bikini - Variant 6","work_id":"RE-011479","work_ids":["RE-011479"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 6 re 011479 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011479"},
+    {"title":"Cowgirl Bikini - Variant 7","work_id":"RE-011480","work_ids":["RE-011480"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 7 re 011480 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011480"},
+    {"title":"Cowgirl Bikini - Variant 8","work_id":"RE-011481","work_ids":["RE-011481"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 8 re 011481 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011481"},
+    {"title":"Cowgirl Bikini - Variant 9","work_id":"RE-011482","work_ids":["RE-011482"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Cowgirl-Bikini.html","search_text":"cowgirl bikini variant 9 re 011482 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque cowgirl bikini html","search_id":"RE011482"},
     {
       "title": "Cowgirl Collage",
       "work_id": "RE-001049",
@@ -71916,42 +71388,8 @@
       "search_text": "kursed kids album cover re 000927 re 000927 paintings paintings 2009 https ronenglish archive github io ron english paintings 2000s detail paintings 2000s 2009 kursed kids album cover html",
       "search_id": "RE000927RE000927"
     },
-    {
-      "title": "Kursed Kids Album Cover Back",
-      "work_id": "RE-001129",
-      "work_ids": [
-        "RE-001129"
-      ],
-      "work_id_status": "valid",
-      "section": "Paintings",
-      "category": "Paintings",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "2012",
-      "url": "https://ronenglish-archive.github.io/ron-english-paintings-2010s/detail/paintings/2010s/2012/kursed-Kids-album-cover-back.html",
-      "repository": "ron-english-paintings-2010s",
-      "path": "detail/paintings/2010s/2012/kursed-Kids-album-cover-back.html",
-      "search_text": "kursed kids album cover back re 001129 re 001129 paintings paintings 2012 https ronenglish archive github io ron english paintings 2010s detail paintings 2010s 2012 kursed kids album cover back html",
-      "search_id": "RE001129RE001129"
-    },
-    {
-      "title": "Kursed Kids album cover front",
-      "work_id": "RE-001130",
-      "work_ids": [
-        "RE-001130"
-      ],
-      "work_id_status": "valid",
-      "section": "Paintings",
-      "category": "Paintings",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "2012",
-      "url": "https://ronenglish-archive.github.io/ron-english-paintings-2010s/detail/paintings/2010s/2012/Kursed-Kids-album-cover-front.html",
-      "repository": "ron-english-paintings-2010s",
-      "path": "detail/paintings/2010s/2012/Kursed-Kids-album-cover-front.html",
-      "search_text": "kursed kids album cover front re 001130 re 001130 paintings paintings 2012 https ronenglish archive github io ron english paintings 2010s detail paintings 2010s 2012 kursed kids album cover front html",
-      "search_id": "RE001130RE001130"
-    },
+    {"title":"Kursed Kids Album Cover Back","work_id":"RE-001129","work_ids":["RE-001129"],"work_id_status":"valid","section":"Paintings","category":"Paintings","series":"","hierarchy_source":"live_logical_navigation","year":"2010","url":"https://ronenglish-archive.github.io/ron-english-paintings-2010s/detail/paintings/2010s/2012/kursed-Kids-album-cover-back.html","repository":"ron-english-paintings-2010s","path":"detail/paintings/2010s/2012/kursed-Kids-album-cover-back.html","search_text":"kursed kids album cover back re 001129 re 001129 paintings paintings 2010 https ronenglish archive github io ron english paintings 2010s detail paintings 2010s 2012 kursed kids album cover back html","search_id":"RE001129RE001129"},
+    {"title":"Kursed Kids album cover front","work_id":"RE-001130","work_ids":["RE-001130"],"work_id_status":"valid","section":"Paintings","category":"Paintings","series":"","hierarchy_source":"live_logical_navigation","year":"2010","url":"https://ronenglish-archive.github.io/ron-english-paintings-2010s/detail/paintings/2010s/2012/Kursed-Kids-album-cover-front.html","repository":"ron-english-paintings-2010s","path":"detail/paintings/2010s/2012/Kursed-Kids-album-cover-front.html","search_text":"kursed kids album cover front re 001130 re 001130 paintings paintings 2010 https ronenglish archive github io ron english paintings 2010s detail paintings 2010s 2012 kursed kids album cover front html","search_id":"RE001130RE001130"},
     {
       "title": "Kursed Kids Duck Luck",
       "work_id": "RE-001182",
@@ -239842,330 +239280,26 @@
       "search_text": "marilyn front re 014666 re 014666 sketches drawings pop culture public figures marilyn turnarounds https ronenglish archive github io ron english sketches pop culture sketches pop culture public figures works re 014666 html",
       "search_id": "RE014666RE014666"
     },
-    {
-      "title": "Marilyn Frontal - Variant 1",
-      "work_id": "RE-011323",
-      "work_ids": [
-        "RE-011323"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 1 re 011323 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011323"
-    },
-    {
-      "title": "Marilyn Frontal - Variant 10",
-      "work_id": "RE-011332",
-      "work_ids": [
-        "RE-011332"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 10 re 011332 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011332"
-    },
-    {
-      "title": "Marilyn Frontal - Variant 11",
-      "work_id": "RE-011333",
-      "work_ids": [
-        "RE-011333"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 11 re 011333 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011333"
-    },
-    {
-      "title": "Marilyn Frontal - Variant 12",
-      "work_id": "RE-011334",
-      "work_ids": [
-        "RE-011334"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 12 re 011334 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011334"
-    },
-    {
-      "title": "Marilyn Frontal - Variant 13",
-      "work_id": "RE-011335",
-      "work_ids": [
-        "RE-011335"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 13 re 011335 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011335"
-    },
-    {
-      "title": "Marilyn Frontal - Variant 14",
-      "work_id": "RE-011336",
-      "work_ids": [
-        "RE-011336"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 14 re 011336 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011336"
-    },
-    {"title":"Marilyn Frontal - Variant 15","work_id":"RE-011337","work_ids":["RE-011337"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2010","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal-Variant-15.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal-Variant-15.html","search_text":"marilyn frontal variant 15 re 011337 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal variant 15 html","search_id":"RE011337"},
-    {
-      "title": "Marilyn Frontal - Variant 16",
-      "work_id": "RE-011338",
-      "work_ids": [
-        "RE-011338"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 16 re 011338 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011338"
-    },
-    {
-      "title": "Marilyn Frontal - Variant 17",
-      "work_id": "RE-011339",
-      "work_ids": [
-        "RE-011339"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 17 re 011339 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011339"
-    },
-    {
-      "title": "Marilyn Frontal - Variant 18",
-      "work_id": "RE-011340",
-      "work_ids": [
-        "RE-011340"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 18 re 011340 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011340"
-    },
-    {
-      "title": "Marilyn Frontal - Variant 19",
-      "work_id": "RE-011341",
-      "work_ids": [
-        "RE-011341"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 19 re 011341 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011341"
-    },
-    {
-      "title": "Marilyn Frontal - Variant 2",
-      "work_id": "RE-011324",
-      "work_ids": [
-        "RE-011324"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 2 re 011324 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011324"
-    },
-    {
-      "title": "Marilyn Frontal - Variant 20",
-      "work_id": "RE-011342",
-      "work_ids": [
-        "RE-011342"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 20 re 011342 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011342"
-    },
-    {
-      "title": "Marilyn Frontal - Variant 3",
-      "work_id": "RE-011325",
-      "work_ids": [
-        "RE-011325"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 3 re 011325 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011325"
-    },
-    {
-      "title": "Marilyn Frontal - Variant 4",
-      "work_id": "RE-011326",
-      "work_ids": [
-        "RE-011326"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 4 re 011326 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011326"
-    },
-    {
-      "title": "Marilyn Frontal - Variant 5",
-      "work_id": "RE-011327",
-      "work_ids": [
-        "RE-011327"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 5 re 011327 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011327"
-    },
-    {
-      "title": "Marilyn Frontal - Variant 6",
-      "work_id": "RE-011328",
-      "work_ids": [
-        "RE-011328"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 6 re 011328 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011328"
-    },
-    {
-      "title": "Marilyn Frontal - Variant 7",
-      "work_id": "RE-011329",
-      "work_ids": [
-        "RE-011329"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 7 re 011329 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011329"
-    },
-    {
-      "title": "Marilyn Frontal - Variant 8",
-      "work_id": "RE-011330",
-      "work_ids": [
-        "RE-011330"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 8 re 011330 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011330"
-    },
-    {
-      "title": "Marilyn Frontal - Variant 9",
-      "work_id": "RE-011331",
-      "work_ids": [
-        "RE-011331"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Frontal.html",
-      "search_text": "marilyn frontal variant 9 re 011331 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html",
-      "search_id": "RE011331"
-    },
+    {"title":"Marilyn Frontal - Variant 1","work_id":"RE-011323","work_ids":["RE-011323"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 1 re 011323 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011323"},
+    {"title":"Marilyn Frontal - Variant 10","work_id":"RE-011332","work_ids":["RE-011332"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 10 re 011332 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011332"},
+    {"title":"Marilyn Frontal - Variant 11","work_id":"RE-011333","work_ids":["RE-011333"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 11 re 011333 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011333"},
+    {"title":"Marilyn Frontal - Variant 12","work_id":"RE-011334","work_ids":["RE-011334"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 12 re 011334 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011334"},
+    {"title":"Marilyn Frontal - Variant 13","work_id":"RE-011335","work_ids":["RE-011335"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 13 re 011335 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011335"},
+    {"title":"Marilyn Frontal - Variant 14","work_id":"RE-011336","work_ids":["RE-011336"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 14 re 011336 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011336"},
+    {"title":"Marilyn Frontal - Variant 15","work_id":"RE-011337","work_ids":["RE-011337"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal-Variant-15.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal-Variant-15.html","search_text":"marilyn frontal variant 15 re 011337 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal variant 15 html","search_id":"RE011337"},
+    {"title":"Marilyn Frontal - Variant 16","work_id":"RE-011338","work_ids":["RE-011338"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 16 re 011338 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011338"},
+    {"title":"Marilyn Frontal - Variant 17","work_id":"RE-011339","work_ids":["RE-011339"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 17 re 011339 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011339"},
+    {"title":"Marilyn Frontal - Variant 18","work_id":"RE-011340","work_ids":["RE-011340"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 18 re 011340 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011340"},
+    {"title":"Marilyn Frontal - Variant 19","work_id":"RE-011341","work_ids":["RE-011341"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 19 re 011341 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011341"},
+    {"title":"Marilyn Frontal - Variant 2","work_id":"RE-011324","work_ids":["RE-011324"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 2 re 011324 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011324"},
+    {"title":"Marilyn Frontal - Variant 20","work_id":"RE-011342","work_ids":["RE-011342"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 20 re 011342 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011342"},
+    {"title":"Marilyn Frontal - Variant 3","work_id":"RE-011325","work_ids":["RE-011325"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 3 re 011325 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011325"},
+    {"title":"Marilyn Frontal - Variant 4","work_id":"RE-011326","work_ids":["RE-011326"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 4 re 011326 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011326"},
+    {"title":"Marilyn Frontal - Variant 5","work_id":"RE-011327","work_ids":["RE-011327"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 5 re 011327 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011327"},
+    {"title":"Marilyn Frontal - Variant 6","work_id":"RE-011328","work_ids":["RE-011328"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 6 re 011328 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011328"},
+    {"title":"Marilyn Frontal - Variant 7","work_id":"RE-011329","work_ids":["RE-011329"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 7 re 011329 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011329"},
+    {"title":"Marilyn Frontal - Variant 8","work_id":"RE-011330","work_ids":["RE-011330"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 8 re 011330 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011330"},
+    {"title":"Marilyn Frontal - Variant 9","work_id":"RE-011331","work_ids":["RE-011331"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Frontal.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Frontal.html","search_text":"marilyn frontal variant 9 re 011331 warholesque warholesque warholesque 2009 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn frontal html","search_id":"RE011331"},
     {
       "title": "Marilyn Manson",
       "work_id": "RE-000625",
@@ -240292,24 +239426,7 @@
       "search_text": "marilyn mini mollusk re 013003 re 013003 sketches drawings squids https ronenglish archive github io ron english sketches animals sketches aquatic dwellers squids marilyn mini mollosk html",
       "search_id": "RE013003RE013003"
     },
-    {
-      "title": "Marilyn Monotone",
-      "work_id": "RE-001068",
-      "work_ids": [
-        "RE-001068"
-      ],
-      "work_id_status": "valid",
-      "section": "Paintings",
-      "category": "Paintings",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "2011",
-      "url": "https://ronenglish-archive.github.io/ron-english-paintings-2010s/detail/paintings/2010s/2011/Marilyn-Monotone.html",
-      "repository": "ron-english-paintings-2010s",
-      "path": "detail/paintings/2010s/2011/Marilyn-Monotone.html",
-      "search_text": "marilyn monotone re 001068 re 001068 paintings paintings 2011 https ronenglish archive github io ron english paintings 2010s detail paintings 2010s 2011 marilyn monotone html",
-      "search_id": "RE001068RE001068"
-    },
+    {"title":"Marilyn Monotone","work_id":"RE-001068","work_ids":["RE-001068"],"work_id_status":"valid","section":"Paintings","category":"Paintings","series":"","hierarchy_source":"live_logical_navigation","year":"2009","url":"https://ronenglish-archive.github.io/ron-english-paintings-2010s/detail/paintings/2010s/2011/Marilyn-Monotone.html","repository":"ron-english-paintings-2010s","path":"detail/paintings/2010s/2011/Marilyn-Monotone.html","search_text":"marilyn monotone re 001068 re 001068 paintings paintings 2009 https ronenglish archive github io ron english paintings 2010s detail paintings 2010s 2011 marilyn monotone html","search_id":"RE001068RE001068"},
     {
       "title": "Marilyn Monroe C",
       "work_id": "RE-000678",
@@ -241471,23 +240588,7 @@
       "search_text": "marilyn three quarters variant 6 re 011222 warholesque warholesque warholesque 2005 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn three quarters html",
       "search_id": "RE011222"
     },
-    {
-      "title": "Marilyn Three Quarters - Variant 60",
-      "work_id": "RE-011276",
-      "work_ids": [
-        "RE-011276"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2005",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Three-Quarters.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Three-Quarters.html",
-      "search_text": "marilyn three quarters variant 60 re 011276 warholesque warholesque warholesque 2005 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn three quarters html",
-      "search_id": "RE011276"
-    },
+    {"title":"Marilyn Three Quarters - Variant 60","work_id":"RE-011276","work_ids":["RE-011276"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2005","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Three-Quarters-Variant-60.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Three-Quarters-Variant-60.html","search_text":"marilyn three quarters variant 60 re 011276 warholesque warholesque warholesque 2005 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn three quarters variant 60 html","search_id":"RE011276"},
     {
       "title": "Marilyn Three Quarters - Variant 61",
       "work_id": "RE-011277",
@@ -284761,23 +283862,7 @@
       "search_text": "splash marilyn mickeys variant 1 re 011167 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque splash marilyn mickeys html",
       "search_id": "RE011167"
     },
-    {
-      "title": "Splash Marilyn Mickeys - Variant 10",
-      "work_id": "RE-011176",
-      "work_ids": [
-        "RE-011176"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2006",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Splash-Marilyn-Mickeys.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Splash-Marilyn-Mickeys.html",
-      "search_text": "splash marilyn mickeys variant 10 re 011176 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque splash marilyn mickeys html",
-      "search_id": "RE011176"
-    },
+    {"title":"Splash Marilyn Mickeys - Variant 10","work_id":"RE-011176","work_ids":["RE-011176"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Splash-Marilyn-Mickeys-Variant-10.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Splash-Marilyn-Mickeys-Variant-10.html","search_text":"splash marilyn mickeys variant 10 re 011176 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque splash marilyn mickeys variant 10 html","search_id":"RE011176"},
     {
       "title": "Splash Marilyn Mickeys - Variant 11",
       "work_id": "RE-011177",
@@ -314543,23 +313628,7 @@
       "search_text": "young andy variant 13 re 011045 warholesque warholesque warholesque 2005 https ronenglish archive github io ron english warholesque paintings warholesque warholesque young andy html",
       "search_id": "RE011045"
     },
-    {
-      "title": "Young Andy - Variant 14",
-      "work_id": "RE-011046",
-      "work_ids": [
-        "RE-011046"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2005",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Young-Andy.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Young-Andy.html",
-      "search_text": "young andy variant 14 re 011046 warholesque warholesque warholesque 2005 https ronenglish archive github io ron english warholesque paintings warholesque warholesque young andy html",
-      "search_id": "RE011046"
-    },
+    {"title":"Young Andy - Variant 14","work_id":"RE-011046","work_ids":["RE-011046"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2005","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Young-Andy-Variant-14.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Young-Andy-Variant-14.html","search_text":"young andy variant 14 re 011046 warholesque warholesque warholesque 2005 https ronenglish archive github io ron english warholesque paintings warholesque warholesque young andy variant 14 html","search_id":"RE011046"},
     {
       "title": "Young Andy - Variant 15",
       "work_id": "RE-011047",
@@ -319565,6 +318634,9 @@
     {"title":"You Are Not Here \u2013 Reynosa","work_id":"RE-017773","work_ids":["RE-017773"],"work_id_status":"valid","section":"Billboards","category":"Billboards","series":"","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"2011","url":"https://ronenglish-archive.github.io/ron-english-billboards/billboards/you-are-not-here-reynosa.html","repository":"ron-english-billboards","path":"billboards/you-are-not-here-reynosa.html","search_text":"you are not here reynosa re 017773 re 017773 billboards billboards 2011 https ronenglish archive github io ron english billboards billboards you are not here reynosa html","search_id":"RE017773RE017773"},
     {"title":"Poultry Rex","work_id":"RE-017717","work_ids":["RE-017717"],"work_id_status":"valid","section":"Billboards","category":"Billboards","series":"","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"2012","url":"https://ronenglish-archive.github.io/ron-english-billboards/billboards/poultry-rex.html","repository":"ron-english-billboards","path":"billboards/poultry-rex.html","search_text":"poultry rex re 017717 re 017717 billboards billboards 2012 https ronenglish archive github io ron english billboards billboards poultry rex html","search_id":"RE017717RE017717"},
     {"title":"Nuart \u2013 Interior Murals","work_id":"RE-017718","work_ids":["RE-017718"],"work_id_status":"valid","section":"Murals","category":"Murals","series":"","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"2012","url":"https://ronenglish-archive.github.io/ron-english-murals/murals/nuart-interior-2012.html","repository":"ron-english-murals","path":"murals/nuart-interior-2012.html","search_text":"nuart interior murals re 017718 re 017718 murals murals 2012 https ronenglish archive github io ron english murals murals nuart interior 2012 html","search_id":"RE017718RE017718"},
-    {"title":"Marilyn Three Quarters - Variant 107","work_id":"RE-017719","work_ids":["RE-017719"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2005","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Three-Quarters-Variant-107.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Three-Quarters-Variant-107.html","search_text":"marilyn three quarters variant 107 re 017719 warholesque warholesque warholesque 2005 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn three quarters variant 107 html","search_id":"RE017719"}
+    {"title":"Marilyn Three Quarters - Variant 107","work_id":"RE-017719","work_ids":["RE-017719"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2005","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Three-Quarters-Variant-107.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Three-Quarters-Variant-107.html","search_text":"marilyn three quarters variant 107 re 017719 warholesque warholesque warholesque 2005 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn three quarters variant 107 html","search_id":"RE017719"},
+    {"title":"Young Andy - Variant 38","work_id":"RE-017774","work_ids":["RE-017774"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"2005","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Young-Andy-Variant-38.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Young-Andy-Variant-38.html","search_text":"young andy variant 38 re 017774 warholesque warholesque warholesque 2005 https ronenglish archive github io ron english warholesque paintings warholesque warholesque young andy variant 38 html","search_id":"RE017774"},
+    {"title":"Young Andy - Variant 39","work_id":"RE-017775","work_ids":["RE-017775"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"2005","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Young-Andy-Variant-39.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Young-Andy-Variant-39.html","search_text":"young andy variant 39 re 017775 warholesque warholesque warholesque 2005 https ronenglish archive github io ron english warholesque paintings warholesque warholesque young andy variant 39 html","search_id":"RE017775"},
+    {"title":"Elvis Elvis - Variant 35","work_id":"RE-017776","work_ids":["RE-017776"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"2007","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Elvis-Elvis-Variant-35.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Elvis-Elvis-Variant-35.html","search_text":"elvis elvis variant 35 re 017776 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque elvis elvis variant 35 html","search_id":"RE017776"}
   ]
 }
