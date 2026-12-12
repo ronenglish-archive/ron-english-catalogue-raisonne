@@ -2,7 +2,7 @@
   "schema_version": 1,
   "generated_utc": "2026-11-11T21:43:04Z",
   "source": "Reconciled review candidate: 2026-11-11 certified 17,926-record baseline plus 62 parent-index-confirmed additions; no full live recrawl",
-  "record_count": 18401,
+  "record_count": 18403,
   "records": [
     {
       "title": "$ Guitar",
@@ -240078,23 +240078,7 @@
       "search_text": "marilyn three quarters variant 32 re 011248 warholesque warholesque warholesque 2005 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn three quarters html",
       "search_id": "RE011248"
     },
-    {
-      "title": "Marilyn Three Quarters - Variant 33",
-      "work_id": "RE-011249",
-      "work_ids": [
-        "RE-011249"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2005",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Three-Quarters.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Marilyn-Three-Quarters.html",
-      "search_text": "marilyn three quarters variant 33 re 011249 warholesque warholesque warholesque 2005 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn three quarters html",
-      "search_id": "RE011249"
-    },
+    {"title":"Marilyn Three Quarters - Variant 33","work_id":"RE-011249","work_ids":["RE-011249"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2005","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Marilyn-Three-Quarters-Variant-33.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Marilyn-Three-Quarters-Variant-33.html","search_text":"marilyn three quarters variant 33 re 011249 warholesque warholesque warholesque 2005 https ronenglish archive github io ron english warholesque paintings warholesque warholesque marilyn three quarters variant 33 html","search_id":"RE011249"},
     {
       "title": "Marilyn Three Quarters - Variant 34",
       "work_id": "RE-011250",
@@ -318638,6 +318622,8 @@
     {"title":"Young Andy - Variant 38","work_id":"RE-017774","work_ids":["RE-017774"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"2005","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Young-Andy-Variant-38.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Young-Andy-Variant-38.html","search_text":"young andy variant 38 re 017774 warholesque warholesque warholesque 2005 https ronenglish archive github io ron english warholesque paintings warholesque warholesque young andy variant 38 html","search_id":"RE017774"},
     {"title":"Young Andy - Variant 39","work_id":"RE-017775","work_ids":["RE-017775"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"2005","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Young-Andy-Variant-39.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Young-Andy-Variant-39.html","search_text":"young andy variant 39 re 017775 warholesque warholesque warholesque 2005 https ronenglish archive github io ron english warholesque paintings warholesque warholesque young andy variant 39 html","search_id":"RE017775"},
     {"title":"Elvis Elvis - Variant 35","work_id":"RE-017776","work_ids":["RE-017776"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"2007","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Elvis-Elvis-Variant-35.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Elvis-Elvis-Variant-35.html","search_text":"elvis elvis variant 35 re 017776 warholesque warholesque warholesque 2007 https ronenglish archive github io ron english warholesque paintings warholesque warholesque elvis elvis variant 35 html","search_id":"RE017776"},
-    {"title":"Old Charlie Profile","work_id":"RE-017779","work_ids":["RE-017779"],"work_id_status":"valid","section":"Sketches & Drawings","category":"Pop Culture & Public Figures","series":"Peanuts","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"","url":"https://ronenglish-archive.github.io/ron-english-sketches-pop-culture/Sketches/pop-culture-public-figures/works/re-017779.html","repository":"ron-english-sketches-pop-culture","path":"Sketches/pop-culture-public-figures/works/re-017779.html","search_text":"old charlie profile re 017779 re 017779 sketches drawings pop culture public figures peanuts https ronenglish archive github io ron english sketches pop culture sketches pop culture public figures works re 017779 html","search_id":"RE017779RE017779"}
+    {"title":"Old Charlie Profile","work_id":"RE-017779","work_ids":["RE-017779"],"work_id_status":"valid","section":"Sketches & Drawings","category":"Pop Culture & Public Figures","series":"Peanuts","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"","url":"https://ronenglish-archive.github.io/ron-english-sketches-pop-culture/Sketches/pop-culture-public-figures/works/re-017779.html","repository":"ron-english-sketches-pop-culture","path":"Sketches/pop-culture-public-figures/works/re-017779.html","search_text":"old charlie profile re 017779 re 017779 sketches drawings pop culture public figures peanuts https ronenglish archive github io ron english sketches pop culture sketches pop culture public figures works re 017779 html","search_id":"RE017779RE017779"},
+    {"title":"Splash Marilyn Mickeys - Variant 22","work_id":"RE-017777","work_ids":["RE-017777"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"2006","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Splash-Marilyn-Mickeys-Variant-22.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Splash-Marilyn-Mickeys-Variant-22.html","search_text":"splash marilyn mickeys variant 22 re 017777 warholesque warholesque warholesque 2006 https ronenglish archive github io ron english warholesque paintings warholesque warholesque splash marilyn mickeys variant 22 html","search_id":"RE017777"},
+    {"title":"Figment - Variant 31","work_id":"RE-017778","work_ids":["RE-017778"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","hierarchy_source":"owner_reviewed_active_parent_navigation","year":"2010","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Figment-Variant-31.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Figment-Variant-31.html","search_text":"figment variant 31 re 017778 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque figment variant 31 html","search_id":"RE017778"}
   ]
 }
