@@ -265701,24 +265701,7 @@
       "search_text": "purple spiderman re 000751 re 000751 paintings paintings 2007 https ronenglish archive github io ron english paintings 2000s detail paintings 2000s 2007 purple spiderman html",
       "search_id": "RE000751RE000751"
     },
-    {
-      "title": "Purple Star Skull",
-      "work_id": "RE-001192",
-      "work_ids": [
-        "RE-001192"
-      ],
-      "work_id_status": "valid",
-      "section": "Paintings",
-      "category": "Paintings",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "2013",
-      "url": "https://ronenglish-archive.github.io/ron-english-paintings-2010s/detail/paintings/2010s/2013/Star-Skull-Frontal.html",
-      "repository": "ron-english-paintings-2010s",
-      "path": "detail/paintings/2010s/2013/Star-Skull-Frontal.html",
-      "search_text": "purple star skull re 001192 re 001192 paintings paintings 2013 https ronenglish archive github io ron english paintings 2010s detail paintings 2010s 2013 star skull frontal html",
-      "search_id": "RE001192RE001192"
-    },
+    {"title":"Purple Star Skull","work_id":"RE-001192","work_ids":["RE-001192"],"work_id_status":"valid","section":"Paintings","category":"Paintings","series":"","hierarchy_source":"live_logical_navigation","year":"2012","url":"https://ronenglish-archive.github.io/ron-english-paintings-2010s/detail/paintings/2010s/2013/Star-Skull-Frontal.html","repository":"ron-english-paintings-2010s","path":"detail/paintings/2010s/2013/Star-Skull-Frontal.html","search_text":"purple star skull re 001192 re 001192 paintings paintings 2012 https ronenglish archive github io ron english paintings 2010s detail paintings 2010s 2013 star skull frontal html","search_id":"RE001192RE001192"},
     {
       "title": "Pussy Pups",
       "work_id": "RE-013977",
