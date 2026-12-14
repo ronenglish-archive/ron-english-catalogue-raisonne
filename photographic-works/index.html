@@ -1,12 +1,12 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Photographic Works | Ron English Catalogue Raisonn&eacute;</title>
-  <link rel="stylesheet" href="../css/styles.css" />
-
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Photographic Works | Ron English Catalogue Raisonné</title>
+<link href="../css/styles.css" rel="stylesheet"/>
+<style>
     :root{
       --muted:#4b5563;
       --border:#e5e7eb;
@@ -208,7 +208,7 @@
       .gallery-grid{ grid-template-columns:1fr; }
     }
   </style>
-  <link rel="icon" type="image/png" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/favicon.png">
+<link href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/favicon.png" rel="icon" type="image/png"/>
 <style id="shared-index-legal-footer-v1">
 /* BEGIN shared index legal footer v1 */
 
@@ -309,633 +309,522 @@ body .footer-pill:focus {
 
 /* END shared index legal footer v1 */
 </style>
-</head>
+<style id="r4-navigation-style">
+.r4-site-nav,.r4-sequence{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:7px;text-align:center;margin:12px auto;max-width:100%;padding:0 4px;box-sizing:border-box;}
+.r4-site-nav .nav-pill,.r4-sequence .nav-pill{display:inline-flex;align-items:center;justify-content:center;min-height:36px;max-width:100%;box-sizing:border-box;border:1px solid #dadde2;border-radius:99px;padding:6px 10px;font:400 14px/1.4 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#111;background:#fff;text-decoration:none;white-space:normal;overflow-wrap:anywhere;text-align:center;}
+.r4-site-nav .nav-pill:hover,.r4-sequence .nav-pill:hover,.r4-site-nav .nav-pill.is-active{background:#f3f4f6;}
+.r4-site-nav .nav-pill:focus-visible,.r4-sequence .nav-pill:focus-visible{outline:2px solid #2563eb;outline-offset:2px;}
+.r4-sequence{gap:10px;margin:20px auto 10px;}
+.r4-sequence .r4-parent{font-size:13px;}
+.r4-site-nav{margin:6px auto 12px;}
+.r4-sequence .nav-pill[hidden]{display:none!important;}
+.r4-detail-footer{border-top:1px solid #e2e4e8;color:#777;font:14px/1.6 system-ui,sans-serif;text-align:center;margin:24px auto 5px;padding:16px 0;}
 
+</style>
+<style id="r4r4-layout">
+.r4-standard-footer{display:block!important;box-sizing:border-box;clear:both;width:calc(100% - 24px);max-width:1100px;margin:30px auto 0!important;padding:16px 0 12px!important;border:0!important;border-top:1px solid #e5e7eb!important;text-align:center!important;color:#6b7280!important;font:14px/1.5 system-ui,sans-serif!important;background:transparent!important;}
+
+/* Original photographic grid, unchanged card sizes and 18px gap. Only center the final two cards at the original three-column breakpoint. */
+@media(min-width:701px) and (max-width:1000px){
+body .gallery-grid{grid-template-columns:repeat(6,minmax(0,1fr));}
+body .gallery-grid>.gallery-item{grid-column:span 2;}
+body .gallery-grid>.gallery-item:nth-child(3n+1):nth-last-child(2){grid-column:2 / span 2;}
+body .gallery-grid>.gallery-item:nth-child(3n+1):last-child{grid-column:3 / span 2;}
+}
+</style></head>
 <body>
-
-  <div class="page-container">
-
-    <nav class="top-nav" aria-label="Site navigation">
-      <a class="nav-pill" href="../index.html">Catalogue home</a>
-    </nav>
-
-    <header class="page-header">
-      <h1 class="page-title">Photographic Works</h1>
-    </header>
-
-    <section class="intro-text" aria-label="Photographic works overview">
-      <p>
-        A structured index of documented photographic works connected to Ron English&rsquo;s practice.
+<div class="page-container">
+<nav aria-label="Site navigation" class="top-nav r4-site-nav">
+<a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/">Catalogue home</a>
+<a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-development/">Development Index</a>
+<a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/search/">Search Catalogue</a>
+</nav>
+<header class="page-header">
+<h1 class="page-title">Photographic Works</h1>
+</header>
+<section aria-label="Photographic works overview" class="intro-text">
+<p>
+        Ron English’s photographic works occupy an important place in his early practice, including staged scenes, hand-drawn figures placed in public settings, and altered environments preserved through photography. Because exact dates for many individual works on this page remain unconfirmed, they are presented together here as photographic works rather than divided into narrower chronological sections.
       </p>
-      <p>
-        Ron English&rsquo;s photographic works occupy an important place in his early practice, including staged scenes, hand-drawn figures placed in public settings, and altered environments preserved through photography. Because exact dates for many individual works on this page remain unconfirmed, they are presented together here as photographic works rather than divided into narrower chronological sections.
-      </p>
-    </section>
-
-    <main class="gallery-wrap">
-      <section class="gallery-grid" aria-label="Photographic works">
-
-<button class="gallery-item" type="button" data-full="../images/photos/20 yard perspective.jpg" data-title="20 Yard Perspective">
-  <img src="../images/photos/20 yard perspective.jpg" alt="20 Yard Perspective" loading="lazy" />
-  <p class="work-title">20 Yard Perspective</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/All Night Broadcast.jpg" data-title="All Night Broadcast">
-  <img src="../images/photos/All Night Broadcast.jpg" alt="All Night Broadcast" loading="lazy" />
-  <p class="work-title">All Night Broadcast</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/Alternate view - Set.jpg" data-title="Alternate View - Set">
-  <img src="../images/photos/Alternate view - Set.jpg" alt="Alternate View - Set" loading="lazy" />
-  <p class="work-title">Alternate View - Set</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/Barmaid at Tomorrow's Hangover Greasy Spoon Saloon.jpg" data-title="Barmaid at Tomorrow's Hangover Greasy Spoon Saloon">
-  <img src="../images/photos/Barmaid at Tomorrow's Hangover Greasy Spoon Saloon.jpg" alt="Barmaid at Tomorrow's Hangover Greasy Spoon Saloon" loading="lazy" />
-  <p class="work-title">Barmaid at Tomorrow's Hangover Greasy Spoon Saloon</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/I'm with the band.jpg" data-title="I'm With the Band">
-  <img src="../images/photos/I'm with the band.jpg" alt="I'm With the Band" loading="lazy" />
-  <p class="work-title">I'm With the Band</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/Kostabi last supper.jpg" data-title="Kostabi Last Supper">
-  <img src="../images/photos/Kostabi last supper.jpg" alt="Kostabi Last Supper" loading="lazy" />
-  <p class="work-title">Kostabi Last Supper</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/Ron - Kostabi tromp l'oile.jpg" data-title="Ron - Kostabi Tromp l&rsquo;Oeil">
-  <img src="../images/photos/Ron - Kostabi tromp l'oile.jpg" alt="Ron - Kostabi Tromp l&rsquo;Oeil" loading="lazy" />
-  <p class="work-title">Ron - Kostabi Tromp l&rsquo;Oeil</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/Tarssa and Ron's Hobo Hieroglyphics.jpg" data-title="Tarssa and Ron's Hobo Hieroglyphics">
-  <img src="../images/photos/Tarssa and Ron's Hobo Hieroglyphics.jpg" alt="Tarssa and Ron's Hobo Hieroglyphics" loading="lazy" />
-  <p class="work-title">Tarssa and Ron's Hobo Hieroglyphics</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/Tipsy Skidrow Clowns.jpg" data-title="Tipsy Skidrow Clowns">
-  <img src="../images/photos/Tipsy Skidrow Clowns.jpg" alt="Tipsy Skidrow Clowns" loading="lazy" />
-  <p class="work-title">Tipsy Skidrow Clowns</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/abandoned mannquin.jpg" data-title="Abandoned Mannquin">
-  <img src="../images/photos/abandoned mannquin.jpg" alt="Abandoned Mannquin" loading="lazy" />
-  <p class="work-title">Abandoned Mannquin</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/acid date.jpg" data-title="Acid Date">
-  <img src="../images/photos/acid date.jpg" alt="Acid Date" loading="lazy" />
-  <p class="work-title">Acid Date</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/air portal.jpg" data-title="Air Portal">
-  <img src="../images/photos/air portal.jpg" alt="Air Portal" loading="lazy" />
-  <p class="work-title">Air Portal</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/anne greenwell.jpg" data-title="Anne Greenwell">
-  <img src="../images/photos/anne greenwell.jpg" alt="Anne Greenwell" loading="lazy" />
-  <p class="work-title">Anne Greenwell</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/art guerra.jpg" data-title="Art Guerra">
-  <img src="../images/photos/art guerra.jpg" alt="Art Guerra" loading="lazy" />
-  <p class="work-title">Art Guerra</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/artist gnome.jpg" data-title="Artist Gnome">
-  <img src="../images/photos/artist gnome.jpg" alt="Artist Gnome" loading="lazy" />
-  <p class="work-title">Artist Gnome</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/austin mural - scott heron.jpg" data-title="Austin Mural - Scott Heron">
-  <img src="../images/photos/austin mural - scott heron.jpg" alt="Austin Mural - Scott Heron" loading="lazy" />
-  <p class="work-title">Austin Mural - Scott Heron</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/austin sideshow.jpg" data-title="Austin Sideshow">
-  <img src="../images/photos/austin sideshow.jpg" alt="Austin Sideshow" loading="lazy" />
-  <p class="work-title">Austin Sideshow</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/balancing on gravity.jpg" data-title="Balancing on Gravity">
-  <img src="../images/photos/balancing on gravity.jpg" alt="Balancing on Gravity" loading="lazy" />
-  <p class="work-title">Balancing on Gravity</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/ballyhoo.jpg" data-title="Ballyhoo">
-  <img src="../images/photos/ballyhoo.jpg" alt="Ballyhoo" loading="lazy" />
-  <p class="work-title">Ballyhoo</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/bar shy.jpg" data-title="Bar Shy">
-  <img src="../images/photos/bar shy.jpg" alt="Bar Shy" loading="lazy" />
-  <p class="work-title">Bar Shy</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/barber schism.jpg" data-title="Barber Schism">
-  <img src="../images/photos/barber schism.jpg" alt="Barber Schism" loading="lazy" />
-  <p class="work-title">Barber Schism</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/basketcase II.jpg" data-title="Basketcase II">
-  <img src="../images/photos/basketcase II.jpg" alt="Basketcase II" loading="lazy" />
-  <p class="work-title">Basketcase II</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/beyond the canvas.jpg" data-title="Beyond the Canvas">
-  <img src="../images/photos/beyond the canvas.jpg" alt="Beyond the Canvas" loading="lazy" />
-  <p class="work-title">Beyond the Canvas</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/bigfoot beer cans.jpg" data-title="Bigfoot Beer Cans">
-  <img src="../images/photos/bigfoot beer cans.jpg" alt="Bigfoot Beer Cans" loading="lazy" />
-  <p class="work-title">Bigfoot Beer Cans</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/boris-karloff.jpg" data-title="Boris-Karloff">
-  <img src="../images/photos/boris-karloff.jpg" alt="Boris-Karloff" loading="lazy" />
-  <p class="work-title">Boris-Karloff</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/burning effigy.jpg" data-title="Burning Effigy">
-  <img src="../images/photos/burning effigy.jpg" alt="Burning Effigy" loading="lazy" />
-  <p class="work-title">Burning Effigy</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/car-parts.jpg" data-title="Car-Parts">
-  <img src="../images/photos/car-parts.jpg" alt="Car-Parts" loading="lazy" />
-  <p class="work-title">Car-Parts</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/cattle drive.jpg" data-title="Cattle Drive">
-  <img src="../images/photos/cattle drive.jpg" alt="Cattle Drive" loading="lazy" />
-  <p class="work-title">Cattle Drive</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/chainsaw 2.jpg" data-title="Chainsaw 2">
-  <img src="../images/photos/chainsaw 2.jpg" alt="Chainsaw 2" loading="lazy" />
-  <p class="work-title">Chainsaw 2</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/chainsaw charlie.jpg" data-title="Chainsaw Charlie">
-  <img src="../images/photos/chainsaw charlie.jpg" alt="Chainsaw Charlie" loading="lazy" />
-  <p class="work-title">Chainsaw Charlie</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/chainsaw.jpg" data-title="Chainsaw">
-  <img src="../images/photos/chainsaw.jpg" alt="Chainsaw" loading="lazy" />
-  <p class="work-title">Chainsaw</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/charlie - tromp l'oiel.jpg" data-title="Charlie - Tromp l&rsquo;Oeil">
-  <img src="../images/photos/charlie - tromp l'oiel.jpg" alt="Charlie - Tromp l&rsquo;Oeil" loading="lazy" />
-  <p class="work-title">Charlie - Tromp l&rsquo;Oeil</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/charlie and ron.jpg" data-title="Charlie and Ron">
-  <img src="../images/photos/charlie and ron.jpg" alt="Charlie and Ron" loading="lazy" />
-  <p class="work-title">Charlie and Ron</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/charlie fishing.jpg" data-title="Charlie Fishing">
-  <img src="../images/photos/charlie fishing.jpg" alt="Charlie Fishing" loading="lazy" />
-  <p class="work-title">Charlie Fishing</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/closed encounter.jpg" data-title="Closed Encounter">
-  <img src="../images/photos/closed encounter.jpg" alt="Closed Encounter" loading="lazy" />
-  <p class="work-title">Closed Encounter</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/corpse commute.jpg" data-title="Corpse Commute">
-  <img src="../images/photos/corpse commute.jpg" alt="Corpse Commute" loading="lazy" />
-  <p class="work-title">Corpse Commute</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/disembodied.jpg" data-title="Disembodied">
-  <img src="../images/photos/disembodied.jpg" alt="Disembodied" loading="lazy" />
-  <p class="work-title">Disembodied</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/dominoes 2.jpg" data-title="Dominoes 2">
-  <img src="../images/photos/dominoes 2.jpg" alt="Dominoes 2" loading="lazy" />
-  <p class="work-title">Dominoes 2</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/dominoes.jpg" data-title="Dominoes">
-  <img src="../images/photos/dominoes.jpg" alt="Dominoes" loading="lazy" />
-  <p class="work-title">Dominoes</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/drear goggles.jpg" data-title="Drear Goggles">
-  <img src="../images/photos/drear goggles.jpg" alt="Drear Goggles" loading="lazy" />
-  <p class="work-title">Drear Goggles</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/entering america.jpg" data-title="Entering America">
-  <img src="../images/photos/entering america.jpg" alt="Entering America" loading="lazy" />
-  <p class="work-title">Entering America</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/eye hand coordination.jpg" data-title="Eye Hand Coordination">
-  <img src="../images/photos/eye hand coordination.jpg" alt="Eye Hand Coordination" loading="lazy" />
-  <p class="work-title">Eye Hand Coordination</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/fatal distraction.jpg" data-title="Fatal Distraction">
-  <img src="../images/photos/fatal distraction.jpg" alt="Fatal Distraction" loading="lazy" />
-  <p class="work-title">Fatal Distraction</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/fortified carousal wine.jpg" data-title="Fortified Carousal Wine">
-  <img src="../images/photos/fortified carousal wine.jpg" alt="Fortified Carousal Wine" loading="lazy" />
-  <p class="work-title">Fortified Carousal Wine</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/frisk risk.jpg" data-title="Frisk Risk">
-  <img src="../images/photos/frisk risk.jpg" alt="Frisk Risk" loading="lazy" />
-  <p class="work-title">Frisk Risk</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/ghost on porch.jpg" data-title="Ghost on Porch">
-  <img src="../images/photos/ghost on porch.jpg" alt="Ghost on Porch" loading="lazy" />
-  <p class="work-title">Ghost on Porch</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/grandmother.jpg" data-title="Grandmother">
-  <img src="../images/photos/grandmother.jpg" alt="Grandmother" loading="lazy" />
-  <p class="work-title">Grandmother</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/half off sale.jpg" data-title="Half Off Sale">
-  <img src="../images/photos/half off sale.jpg" alt="Half Off Sale" loading="lazy" />
-  <p class="work-title">Half Off Sale</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/hand drawn shake.jpg" data-title="Hand Drawn Shake">
-  <img src="../images/photos/hand drawn shake.jpg" alt="Hand Drawn Shake" loading="lazy" />
-  <p class="work-title">Hand Drawn Shake</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/he trunk.jpg" data-title="He Trunk">
-  <img src="../images/photos/he trunk.jpg" alt="He Trunk" loading="lazy" />
-  <p class="work-title">He Trunk</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/head above shoulders.jpg" data-title="Head Above Shoulders">
-  <img src="../images/photos/head above shoulders.jpg" alt="Head Above Shoulders" loading="lazy" />
-  <p class="work-title">Head Above Shoulders</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/head hunter 1.jpg" data-title="Head Hunter 1">
-  <img src="../images/photos/head hunter 1.jpg" alt="Head Hunter 1" loading="lazy" />
-  <p class="work-title">Head Hunter 1</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/head hunter 2.jpg" data-title="Head Hunter 2">
-  <img src="../images/photos/head hunter 2.jpg" alt="Head Hunter 2" loading="lazy" />
-  <p class="work-title">Head Hunter 2</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/heart - love dog.jpg" data-title="Heart - Love Dog">
-  <img src="../images/photos/heart - love dog.jpg" alt="Heart - Love Dog" loading="lazy" />
-  <p class="work-title">Heart - Love Dog</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/high five three.jpg" data-title="High Five Three">
-  <img src="../images/photos/high five three.jpg" alt="High Five Three" loading="lazy" />
-  <p class="work-title">High Five Three</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/hot texas fun.jpg" data-title="Hot Texas Fun">
-  <img src="../images/photos/hot texas fun.jpg" alt="Hot Texas Fun" loading="lazy" />
-  <p class="work-title">Hot Texas Fun</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/house of dolls.jpg" data-title="House of Dolls">
-  <img src="../images/photos/house of dolls.jpg" alt="House of Dolls" loading="lazy" />
-  <p class="work-title">House of Dolls</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/idle poor.jpg" data-title="Idle Poor">
-  <img src="../images/photos/idle poor.jpg" alt="Idle Poor" loading="lazy" />
-  <p class="work-title">Idle Poor</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/indian wrestling.jpg" data-title="Indian Wrestling">
-  <img src="../images/photos/indian wrestling.jpg" alt="Indian Wrestling" loading="lazy" />
-  <p class="work-title">Indian Wrestling</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/indulge.jpg" data-title="Indulge">
-  <img src="../images/photos/indulge.jpg" alt="Indulge" loading="lazy" />
-  <p class="work-title">Indulge</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/jah bless the jobless.jpg" data-title="Jah Bless the Jobless">
-  <img src="../images/photos/jah bless the jobless.jpg" alt="Jah Bless the Jobless" loading="lazy" />
-  <p class="work-title">Jah Bless the Jobless</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/jim english - tromp l'oile.jpg" data-title="Jim English - Tromp l&rsquo;Oeil">
-  <img src="../images/photos/jim english - tromp l'oile.jpg" alt="Jim English - Tromp l&rsquo;Oeil" loading="lazy" />
-  <p class="work-title">Jim English - Tromp l&rsquo;Oeil</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/jim english cardboard setup.jpg" data-title="Jim English Cardboard Setup">
-  <img src="../images/photos/jim english cardboard setup.jpg" alt="Jim English Cardboard Setup" loading="lazy" />
-  <p class="work-title">Jim English Cardboard Setup</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/last supper.jpg" data-title="Last Supper">
-  <img src="../images/photos/last supper.jpg" alt="Last Supper" loading="lazy" />
-  <p class="work-title">Last Supper</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/laundry brats.jpg" data-title="Laundry Brats">
-  <img src="../images/photos/laundry brats.jpg" alt="Laundry Brats" loading="lazy" />
-  <p class="work-title">Laundry Brats</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/leaning on a fence.jpg" data-title="Leaning on a Fence">
-  <img src="../images/photos/leaning on a fence.jpg" alt="Leaning on a Fence" loading="lazy" />
-  <p class="work-title">Leaning on a Fence</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/loitering.jpg" data-title="Loitering">
-  <img src="../images/photos/loitering.jpg" alt="Loitering" loading="lazy" />
-  <p class="work-title">Loitering</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/losers on display.jpg" data-title="Losers on Display">
-  <img src="../images/photos/losers on display.jpg" alt="Losers on Display" loading="lazy" />
-  <p class="work-title">Losers on Display</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/love and lust.jpg" data-title="Love and Lust">
-  <img src="../images/photos/love and lust.jpg" alt="Love and Lust" loading="lazy" />
-  <p class="work-title">Love and Lust</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/lunch break.jpg" data-title="Lunch Break">
-  <img src="../images/photos/lunch break.jpg" alt="Lunch Break" loading="lazy" />
-  <p class="work-title">Lunch Break</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/made in the shade.jpg" data-title="Made in the Shade">
-  <img src="../images/photos/made in the shade.jpg" alt="Made in the Shade" loading="lazy" />
-  <p class="work-title">Made in the Shade</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/mary harvesting divine sperm.jpg" data-title="Mary Harvesting Divine Sperm">
-  <img src="../images/photos/mary harvesting divine sperm.jpg" alt="Mary Harvesting Divine Sperm" loading="lazy" />
-  <p class="work-title">Mary Harvesting Divine Sperm</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/negative positive.jpg" data-title="Negative Positive">
-  <img src="../images/photos/negative positive.jpg" alt="Negative Positive" loading="lazy" />
-  <p class="work-title">Negative Positive</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/noveau doll collection.jpg" data-title="Noveau Doll Collection">
-  <img src="../images/photos/noveau doll collection.jpg" alt="Noveau Doll Collection" loading="lazy" />
-  <p class="work-title">Noveau Doll Collection</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/one plus two.jpg" data-title="One Plus Two">
-  <img src="../images/photos/one plus two.jpg" alt="One Plus Two" loading="lazy" />
-  <p class="work-title">One Plus Two</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/open house.jpg" data-title="Open House">
-  <img src="../images/photos/open house.jpg" alt="Open House" loading="lazy" />
-  <p class="work-title">Open House</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/pamela.jpg" data-title="Pamela">
-  <img src="../images/photos/pamela.jpg" alt="Pamela" loading="lazy" />
-  <p class="work-title">Pamela</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/patrons at a dive bar in dallas.jpg" data-title="Patrons at a Dive Bar in Dallas">
-  <img src="../images/photos/patrons at a dive bar in dallas.jpg" alt="Patrons at a Dive Bar in Dallas" loading="lazy" />
-  <p class="work-title">Patrons at a Dive Bar in Dallas</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/peds pretending.jpg" data-title="Peds Pretending">
-  <img src="../images/photos/peds pretending.jpg" alt="Peds Pretending" loading="lazy" />
-  <p class="work-title">Peds Pretending</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/perspective.jpg" data-title="Perspective">
-  <img src="../images/photos/perspective.jpg" alt="Perspective" loading="lazy" />
-  <p class="work-title">Perspective</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/pet bear.jpg" data-title="Pet Bear">
-  <img src="../images/photos/pet bear.jpg" alt="Pet Bear" loading="lazy" />
-  <p class="work-title">Pet Bear</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/play date with death.jpg" data-title="Play Date with Death">
-  <img src="../images/photos/play date with death.jpg" alt="Play Date with Death" loading="lazy" />
-  <p class="work-title">Play Date with Death</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/reface.jpg" data-title="Reface">
-  <img src="../images/photos/reface.jpg" alt="Reface" loading="lazy" />
-  <p class="work-title">Reface</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/refacement girl.jpg" data-title="Refacement Girl">
-  <img src="../images/photos/refacement girl.jpg" alt="Refacement Girl" loading="lazy" />
-  <p class="work-title">Refacement Girl</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/reliable reality.jpg" data-title="Reliable Reality">
-  <img src="../images/photos/reliable reality.jpg" alt="Reliable Reality" loading="lazy" />
-  <p class="work-title">Reliable Reality</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/ron with hand-drawn cutouts.jpg" data-title="Ron with Hand-Drawn Cutouts">
-  <img src="../images/photos/ron with hand-drawn cutouts.jpg" alt="Ron with Hand-Drawn Cutouts" loading="lazy" />
-  <p class="work-title">Ron with Hand-Drawn Cutouts</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/ron.jpg" data-title="Ron">
-  <img src="../images/photos/ron.jpg" alt="Ron" loading="lazy" />
-  <p class="work-title">Ron</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/self portrait.jpg" data-title="Self Portrait">
-  <img src="../images/photos/self portrait.jpg" alt="Self Portrait" loading="lazy" />
-  <p class="work-title">Self Portrait</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/shaking hands with an ancestor.jpg" data-title="Shaking Hands with an Ancestor">
-  <img src="../images/photos/shaking hands with an ancestor.jpg" alt="Shaking Hands with an Ancestor" loading="lazy" />
-  <p class="work-title">Shaking Hands with an Ancestor</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/shawn.jpg" data-title="Shawn">
-  <img src="../images/photos/shawn.jpg" alt="Shawn" loading="lazy" />
-  <p class="work-title">Shawn</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/sideshow exit.jpg" data-title="Sideshow Exit">
-  <img src="../images/photos/sideshow exit.jpg" alt="Sideshow Exit" loading="lazy" />
-  <p class="work-title">Sideshow Exit</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/simon is.jpg" data-title="Simon Is">
-  <img src="../images/photos/simon is.jpg" alt="Simon Is" loading="lazy" />
-  <p class="work-title">Simon Is</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/surviving another afterlife.jpg" data-title="Surviving Another Afterlife">
-  <img src="../images/photos/surviving another afterlife.jpg" alt="Surviving Another Afterlife" loading="lazy" />
-  <p class="work-title">Surviving Another Afterlife</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/sutcliffs on the roof.jpg" data-title="Sutcliffs on the Roof">
-  <img src="../images/photos/sutcliffs on the roof.jpg" alt="Sutcliffs on the Roof" loading="lazy" />
-  <p class="work-title">Sutcliffs on the Roof</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/tarssa.jpg" data-title="Tarssa">
-  <img src="../images/photos/tarssa.jpg" alt="Tarssa" loading="lazy" />
-  <p class="work-title">Tarssa</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/the clown's daughter 2.jpg" data-title="The Clown's Daughter 2">
-  <img src="../images/photos/the clown's daughter 2.jpg" alt="The Clown's Daughter 2" loading="lazy" />
-  <p class="work-title">The Clown's Daughter 2</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/the clown's daughter.jpg" data-title="The Clown's Daughter">
-  <img src="../images/photos/the clown's daughter.jpg" alt="The Clown's Daughter" loading="lazy" />
-  <p class="work-title">The Clown's Daughter</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/the horse's hallucination.jpg" data-title="The Horse's Hallucination">
-  <img src="../images/photos/the horse's hallucination.jpg" alt="The Horse's Hallucination" loading="lazy" />
-  <p class="work-title">The Horse's Hallucination</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/the little drummer boy.jpg" data-title="The Little Drummer Boy">
-  <img src="../images/photos/the little drummer boy.jpg" alt="The Little Drummer Boy" loading="lazy" />
-  <p class="work-title">The Little Drummer Boy</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/the midway.jpg" data-title="The Midway">
-  <img src="../images/photos/the midway.jpg" alt="The Midway" loading="lazy" />
-  <p class="work-title">The Midway</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/the proposal.jpg" data-title="The Proposal">
-  <img src="../images/photos/the proposal.jpg" alt="The Proposal" loading="lazy" />
-  <p class="work-title">The Proposal</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/third wheel.jpg" data-title="Third Wheel">
-  <img src="../images/photos/third wheel.jpg" alt="Third Wheel" loading="lazy" />
-  <p class="work-title">Third Wheel</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/ticket takers for giant snakes.jpg" data-title="Ticket Takers for Giant Snakes">
-  <img src="../images/photos/ticket takers for giant snakes.jpg" alt="Ticket Takers for Giant Snakes" loading="lazy" />
-  <p class="work-title">Ticket Takers for Giant Snakes</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/tiled room 1.jpg" data-title="Tiled Room 1">
-  <img src="../images/photos/tiled room 1.jpg" alt="Tiled Room 1" loading="lazy" />
-  <p class="work-title">Tiled Room 1</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/tiled room 2.jpg" data-title="Tiled Room 2">
-  <img src="../images/photos/tiled room 2.jpg" alt="Tiled Room 2" loading="lazy" />
-  <p class="work-title">Tiled Room 2</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/tiled room 3.jpg" data-title="Tiled Room 3">
-  <img src="../images/photos/tiled room 3.jpg" alt="Tiled Room 3" loading="lazy" />
-  <p class="work-title">Tiled Room 3</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/tiled room 4.jpg" data-title="Tiled Room 4">
-  <img src="../images/photos/tiled room 4.jpg" alt="Tiled Room 4" loading="lazy" />
-  <p class="work-title">Tiled Room 4</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/tiled room with ron.jpg" data-title="Tiled Room with Ron">
-  <img src="../images/photos/tiled room with ron.jpg" alt="Tiled Room with Ron" loading="lazy" />
-  <p class="work-title">Tiled Room with Ron</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/tiled room.jpg" data-title="Tiled Room">
-  <img src="../images/photos/tiled room.jpg" alt="Tiled Room" loading="lazy" />
-  <p class="work-title">Tiled Room</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/tired and hungry.jpg" data-title="Tired and Hungry">
-  <img src="../images/photos/tired and hungry.jpg" alt="Tired and Hungry" loading="lazy" />
-  <p class="work-title">Tired and Hungry</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/two-headed baby.jpg" data-title="Two-Headed Baby">
-  <img src="../images/photos/two-headed baby.jpg" alt="Two-Headed Baby" loading="lazy" />
-  <p class="work-title">Two-Headed Baby</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/tying the picture together.jpg" data-title="Tying the Picture Together">
-  <img src="../images/photos/tying the picture together.jpg" alt="Tying the Picture Together" loading="lazy" />
-  <p class="work-title">Tying the Picture Together</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/wall flower.jpg" data-title="Wall Flower">
-  <img src="../images/photos/wall flower.jpg" alt="Wall Flower" loading="lazy" />
-  <p class="work-title">Wall Flower</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/who owns america.jpg" data-title="Who Owns America">
-  <img src="../images/photos/who owns america.jpg" alt="Who Owns America" loading="lazy" />
-  <p class="work-title">Who Owns America</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/window reflection.jpg" data-title="Window Reflection">
-  <img src="../images/photos/window reflection.jpg" alt="Window Reflection" loading="lazy" />
-  <p class="work-title">Window Reflection</p>
-</button>
-
-<button class="gallery-item" type="button" data-full="../images/photos/window shopping.jpg" data-title="Window Shopping">
-  <img src="../images/photos/window shopping.jpg" alt="Window Shopping" loading="lazy" />
-  <p class="work-title">Window Shopping</p>
-</button>
-
-      </section>
-    </main>
-    <footer class="page-footer">
-      <p>Published via GitHub Pages for research, scholarship, and reference purposes.</p>
-      <nav class="footer-pills" aria-label="Footer navigation">
-        <a class="footer-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/">Catalogue Home</a>
-
-      </nav>
-    </footer>
-
-  </div>
-
-  <div class="lightbox" id="lightbox" aria-hidden="true">
-    <div class="lightbox-inner">
-      <button class="lightbox-close" type="button" aria-label="Close enlarged image">&times;</button>
-      <img id="lightbox-image" src="" alt="" />
-      <p class="lightbox-caption" id="lightbox-caption"></p>
-    </div>
-  </div>
-
-  <script>
+</section>
+<main class="gallery-wrap">
+<section aria-label="Photographic works" class="gallery-grid">
+<button class="gallery-item" data-full="../images/photos/20 yard perspective.jpg" data-title="20 Yard Perspective" type="button">
+<img alt="20 Yard Perspective" loading="lazy" src="../images/photos/20 yard perspective.jpg"/>
+<p class="work-title">20 Yard Perspective</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/All Night Broadcast.jpg" data-title="All Night Broadcast" type="button">
+<img alt="All Night Broadcast" loading="lazy" src="../images/photos/All Night Broadcast.jpg"/>
+<p class="work-title">All Night Broadcast</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/Alternate view - Set.jpg" data-title="Alternate View - Set" type="button">
+<img alt="Alternate View - Set" loading="lazy" src="../images/photos/Alternate view - Set.jpg"/>
+<p class="work-title">Alternate View - Set</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/Barmaid at Tomorrow's Hangover Greasy Spoon Saloon.jpg" data-title="Barmaid at Tomorrow's Hangover Greasy Spoon Saloon" type="button">
+<img alt="Barmaid at Tomorrow's Hangover Greasy Spoon Saloon" loading="lazy" src="../images/photos/Barmaid at Tomorrow's Hangover Greasy Spoon Saloon.jpg"/>
+<p class="work-title">Barmaid at Tomorrow's Hangover Greasy Spoon Saloon</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/I'm with the band.jpg" data-title="I'm With the Band" type="button">
+<img alt="I'm With the Band" loading="lazy" src="../images/photos/I'm with the band.jpg"/>
+<p class="work-title">I'm With the Band</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/Kostabi last supper.jpg" data-title="Kostabi Last Supper" type="button">
+<img alt="Kostabi Last Supper" loading="lazy" src="../images/photos/Kostabi last supper.jpg"/>
+<p class="work-title">Kostabi Last Supper</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/Ron - Kostabi tromp l'oile.jpg" data-title="Ron - Kostabi Tromp l’Oeil" type="button">
+<img alt="Ron - Kostabi Tromp l’Oeil" loading="lazy" src="../images/photos/Ron - Kostabi tromp l'oile.jpg"/>
+<p class="work-title">Ron - Kostabi Tromp l’Oeil</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/Tarssa and Ron's Hobo Hieroglyphics.jpg" data-title="Tarssa and Ron's Hobo Hieroglyphics" type="button">
+<img alt="Tarssa and Ron's Hobo Hieroglyphics" loading="lazy" src="../images/photos/Tarssa and Ron's Hobo Hieroglyphics.jpg"/>
+<p class="work-title">Tarssa and Ron's Hobo Hieroglyphics</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/Tipsy Skidrow Clowns.jpg" data-title="Tipsy Skidrow Clowns" type="button">
+<img alt="Tipsy Skidrow Clowns" loading="lazy" src="../images/photos/Tipsy Skidrow Clowns.jpg"/>
+<p class="work-title">Tipsy Skidrow Clowns</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/abandoned mannquin.jpg" data-title="Abandoned Mannquin" type="button">
+<img alt="Abandoned Mannquin" loading="lazy" src="../images/photos/abandoned mannquin.jpg"/>
+<p class="work-title">Abandoned Mannquin</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/acid date.jpg" data-title="Acid Date" type="button">
+<img alt="Acid Date" loading="lazy" src="../images/photos/acid date.jpg"/>
+<p class="work-title">Acid Date</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/air portal.jpg" data-title="Air Portal" type="button">
+<img alt="Air Portal" loading="lazy" src="../images/photos/air portal.jpg"/>
+<p class="work-title">Air Portal</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/anne greenwell.jpg" data-title="Anne Greenwell" type="button">
+<img alt="Anne Greenwell" loading="lazy" src="../images/photos/anne greenwell.jpg"/>
+<p class="work-title">Anne Greenwell</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/art guerra.jpg" data-title="Art Guerra" type="button">
+<img alt="Art Guerra" loading="lazy" src="../images/photos/art guerra.jpg"/>
+<p class="work-title">Art Guerra</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/artist gnome.jpg" data-title="Artist Gnome" type="button">
+<img alt="Artist Gnome" loading="lazy" src="../images/photos/artist gnome.jpg"/>
+<p class="work-title">Artist Gnome</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/austin mural - scott heron.jpg" data-title="Austin Mural - Scott Heron" type="button">
+<img alt="Austin Mural - Scott Heron" loading="lazy" src="../images/photos/austin mural - scott heron.jpg"/>
+<p class="work-title">Austin Mural - Scott Heron</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/austin sideshow.jpg" data-title="Austin Sideshow" type="button">
+<img alt="Austin Sideshow" loading="lazy" src="../images/photos/austin sideshow.jpg"/>
+<p class="work-title">Austin Sideshow</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/balancing on gravity.jpg" data-title="Balancing on Gravity" type="button">
+<img alt="Balancing on Gravity" loading="lazy" src="../images/photos/balancing on gravity.jpg"/>
+<p class="work-title">Balancing on Gravity</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/ballyhoo.jpg" data-title="Ballyhoo" type="button">
+<img alt="Ballyhoo" loading="lazy" src="../images/photos/ballyhoo.jpg"/>
+<p class="work-title">Ballyhoo</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/bar shy.jpg" data-title="Bar Shy" type="button">
+<img alt="Bar Shy" loading="lazy" src="../images/photos/bar shy.jpg"/>
+<p class="work-title">Bar Shy</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/barber schism.jpg" data-title="Barber Schism" type="button">
+<img alt="Barber Schism" loading="lazy" src="../images/photos/barber schism.jpg"/>
+<p class="work-title">Barber Schism</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/basketcase II.jpg" data-title="Basketcase II" type="button">
+<img alt="Basketcase II" loading="lazy" src="../images/photos/basketcase II.jpg"/>
+<p class="work-title">Basketcase II</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/beyond the canvas.jpg" data-title="Beyond the Canvas" type="button">
+<img alt="Beyond the Canvas" loading="lazy" src="../images/photos/beyond the canvas.jpg"/>
+<p class="work-title">Beyond the Canvas</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/bigfoot beer cans.jpg" data-title="Bigfoot Beer Cans" type="button">
+<img alt="Bigfoot Beer Cans" loading="lazy" src="../images/photos/bigfoot beer cans.jpg"/>
+<p class="work-title">Bigfoot Beer Cans</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/boris-karloff.jpg" data-title="Boris-Karloff" type="button">
+<img alt="Boris-Karloff" loading="lazy" src="../images/photos/boris-karloff.jpg"/>
+<p class="work-title">Boris-Karloff</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/burning effigy.jpg" data-title="Burning Effigy" type="button">
+<img alt="Burning Effigy" loading="lazy" src="../images/photos/burning effigy.jpg"/>
+<p class="work-title">Burning Effigy</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/car-parts.jpg" data-title="Car-Parts" type="button">
+<img alt="Car-Parts" loading="lazy" src="../images/photos/car-parts.jpg"/>
+<p class="work-title">Car-Parts</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/cattle drive.jpg" data-title="Cattle Drive" type="button">
+<img alt="Cattle Drive" loading="lazy" src="../images/photos/cattle drive.jpg"/>
+<p class="work-title">Cattle Drive</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/chainsaw 2.jpg" data-title="Chainsaw 2" type="button">
+<img alt="Chainsaw 2" loading="lazy" src="../images/photos/chainsaw 2.jpg"/>
+<p class="work-title">Chainsaw 2</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/chainsaw charlie.jpg" data-title="Chainsaw Charlie" type="button">
+<img alt="Chainsaw Charlie" loading="lazy" src="../images/photos/chainsaw charlie.jpg"/>
+<p class="work-title">Chainsaw Charlie</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/chainsaw.jpg" data-title="Chainsaw" type="button">
+<img alt="Chainsaw" loading="lazy" src="../images/photos/chainsaw.jpg"/>
+<p class="work-title">Chainsaw</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/charlie - tromp l'oiel.jpg" data-title="Charlie - Tromp l’Oeil" type="button">
+<img alt="Charlie - Tromp l’Oeil" loading="lazy" src="../images/photos/charlie - tromp l'oiel.jpg"/>
+<p class="work-title">Charlie - Tromp l’Oeil</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/charlie and ron.jpg" data-title="Charlie and Ron" type="button">
+<img alt="Charlie and Ron" loading="lazy" src="../images/photos/charlie and ron.jpg"/>
+<p class="work-title">Charlie and Ron</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/charlie fishing.jpg" data-title="Charlie Fishing" type="button">
+<img alt="Charlie Fishing" loading="lazy" src="../images/photos/charlie fishing.jpg"/>
+<p class="work-title">Charlie Fishing</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/closed encounter.jpg" data-title="Closed Encounter" type="button">
+<img alt="Closed Encounter" loading="lazy" src="../images/photos/closed encounter.jpg"/>
+<p class="work-title">Closed Encounter</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/corpse commute.jpg" data-title="Corpse Commute" type="button">
+<img alt="Corpse Commute" loading="lazy" src="../images/photos/corpse commute.jpg"/>
+<p class="work-title">Corpse Commute</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/disembodied.jpg" data-title="Disembodied" type="button">
+<img alt="Disembodied" loading="lazy" src="../images/photos/disembodied.jpg"/>
+<p class="work-title">Disembodied</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/dominoes 2.jpg" data-title="Dominoes 2" type="button">
+<img alt="Dominoes 2" loading="lazy" src="../images/photos/dominoes 2.jpg"/>
+<p class="work-title">Dominoes 2</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/dominoes.jpg" data-title="Dominoes" type="button">
+<img alt="Dominoes" loading="lazy" src="../images/photos/dominoes.jpg"/>
+<p class="work-title">Dominoes</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/drear goggles.jpg" data-title="Drear Goggles" type="button">
+<img alt="Drear Goggles" loading="lazy" src="../images/photos/drear goggles.jpg"/>
+<p class="work-title">Drear Goggles</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/entering america.jpg" data-title="Entering America" type="button">
+<img alt="Entering America" loading="lazy" src="../images/photos/entering america.jpg"/>
+<p class="work-title">Entering America</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/eye hand coordination.jpg" data-title="Eye Hand Coordination" type="button">
+<img alt="Eye Hand Coordination" loading="lazy" src="../images/photos/eye hand coordination.jpg"/>
+<p class="work-title">Eye Hand Coordination</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/fatal distraction.jpg" data-title="Fatal Distraction" type="button">
+<img alt="Fatal Distraction" loading="lazy" src="../images/photos/fatal distraction.jpg"/>
+<p class="work-title">Fatal Distraction</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/fortified carousal wine.jpg" data-title="Fortified Carousal Wine" type="button">
+<img alt="Fortified Carousal Wine" loading="lazy" src="../images/photos/fortified carousal wine.jpg"/>
+<p class="work-title">Fortified Carousal Wine</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/frisk risk.jpg" data-title="Frisk Risk" type="button">
+<img alt="Frisk Risk" loading="lazy" src="../images/photos/frisk risk.jpg"/>
+<p class="work-title">Frisk Risk</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/ghost on porch.jpg" data-title="Ghost on Porch" type="button">
+<img alt="Ghost on Porch" loading="lazy" src="../images/photos/ghost on porch.jpg"/>
+<p class="work-title">Ghost on Porch</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/grandmother.jpg" data-title="Grandmother" type="button">
+<img alt="Grandmother" loading="lazy" src="../images/photos/grandmother.jpg"/>
+<p class="work-title">Grandmother</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/half off sale.jpg" data-title="Half Off Sale" type="button">
+<img alt="Half Off Sale" loading="lazy" src="../images/photos/half off sale.jpg"/>
+<p class="work-title">Half Off Sale</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/hand drawn shake.jpg" data-title="Hand Drawn Shake" type="button">
+<img alt="Hand Drawn Shake" loading="lazy" src="../images/photos/hand drawn shake.jpg"/>
+<p class="work-title">Hand Drawn Shake</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/he trunk.jpg" data-title="He Trunk" type="button">
+<img alt="He Trunk" loading="lazy" src="../images/photos/he trunk.jpg"/>
+<p class="work-title">He Trunk</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/head above shoulders.jpg" data-title="Head Above Shoulders" type="button">
+<img alt="Head Above Shoulders" loading="lazy" src="../images/photos/head above shoulders.jpg"/>
+<p class="work-title">Head Above Shoulders</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/head hunter 1.jpg" data-title="Head Hunter 1" type="button">
+<img alt="Head Hunter 1" loading="lazy" src="../images/photos/head hunter 1.jpg"/>
+<p class="work-title">Head Hunter 1</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/head hunter 2.jpg" data-title="Head Hunter 2" type="button">
+<img alt="Head Hunter 2" loading="lazy" src="../images/photos/head hunter 2.jpg"/>
+<p class="work-title">Head Hunter 2</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/heart - love dog.jpg" data-title="Heart - Love Dog" type="button">
+<img alt="Heart - Love Dog" loading="lazy" src="../images/photos/heart - love dog.jpg"/>
+<p class="work-title">Heart - Love Dog</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/high five three.jpg" data-title="High Five Three" type="button">
+<img alt="High Five Three" loading="lazy" src="../images/photos/high five three.jpg"/>
+<p class="work-title">High Five Three</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/hot texas fun.jpg" data-title="Hot Texas Fun" type="button">
+<img alt="Hot Texas Fun" loading="lazy" src="../images/photos/hot texas fun.jpg"/>
+<p class="work-title">Hot Texas Fun</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/house of dolls.jpg" data-title="House of Dolls" type="button">
+<img alt="House of Dolls" loading="lazy" src="../images/photos/house of dolls.jpg"/>
+<p class="work-title">House of Dolls</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/idle poor.jpg" data-title="Idle Poor" type="button">
+<img alt="Idle Poor" loading="lazy" src="../images/photos/idle poor.jpg"/>
+<p class="work-title">Idle Poor</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/indian wrestling.jpg" data-title="Indian Wrestling" type="button">
+<img alt="Indian Wrestling" loading="lazy" src="../images/photos/indian wrestling.jpg"/>
+<p class="work-title">Indian Wrestling</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/indulge.jpg" data-title="Indulge" type="button">
+<img alt="Indulge" loading="lazy" src="../images/photos/indulge.jpg"/>
+<p class="work-title">Indulge</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/jah bless the jobless.jpg" data-title="Jah Bless the Jobless" type="button">
+<img alt="Jah Bless the Jobless" loading="lazy" src="../images/photos/jah bless the jobless.jpg"/>
+<p class="work-title">Jah Bless the Jobless</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/jim english - tromp l'oile.jpg" data-title="Jim English - Tromp l’Oeil" type="button">
+<img alt="Jim English - Tromp l’Oeil" loading="lazy" src="../images/photos/jim english - tromp l'oile.jpg"/>
+<p class="work-title">Jim English - Tromp l’Oeil</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/jim english cardboard setup.jpg" data-title="Jim English Cardboard Setup" type="button">
+<img alt="Jim English Cardboard Setup" loading="lazy" src="../images/photos/jim english cardboard setup.jpg"/>
+<p class="work-title">Jim English Cardboard Setup</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/last supper.jpg" data-title="Last Supper" type="button">
+<img alt="Last Supper" loading="lazy" src="../images/photos/last supper.jpg"/>
+<p class="work-title">Last Supper</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/laundry brats.jpg" data-title="Laundry Brats" type="button">
+<img alt="Laundry Brats" loading="lazy" src="../images/photos/laundry brats.jpg"/>
+<p class="work-title">Laundry Brats</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/leaning on a fence.jpg" data-title="Leaning on a Fence" type="button">
+<img alt="Leaning on a Fence" loading="lazy" src="../images/photos/leaning on a fence.jpg"/>
+<p class="work-title">Leaning on a Fence</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/loitering.jpg" data-title="Loitering" type="button">
+<img alt="Loitering" loading="lazy" src="../images/photos/loitering.jpg"/>
+<p class="work-title">Loitering</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/losers on display.jpg" data-title="Losers on Display" type="button">
+<img alt="Losers on Display" loading="lazy" src="../images/photos/losers on display.jpg"/>
+<p class="work-title">Losers on Display</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/love and lust.jpg" data-title="Love and Lust" type="button">
+<img alt="Love and Lust" loading="lazy" src="../images/photos/love and lust.jpg"/>
+<p class="work-title">Love and Lust</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/lunch break.jpg" data-title="Lunch Break" type="button">
+<img alt="Lunch Break" loading="lazy" src="../images/photos/lunch break.jpg"/>
+<p class="work-title">Lunch Break</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/made in the shade.jpg" data-title="Made in the Shade" type="button">
+<img alt="Made in the Shade" loading="lazy" src="../images/photos/made in the shade.jpg"/>
+<p class="work-title">Made in the Shade</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/mary harvesting divine sperm.jpg" data-title="Mary Harvesting Divine Sperm" type="button">
+<img alt="Mary Harvesting Divine Sperm" loading="lazy" src="../images/photos/mary harvesting divine sperm.jpg"/>
+<p class="work-title">Mary Harvesting Divine Sperm</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/negative positive.jpg" data-title="Negative Positive" type="button">
+<img alt="Negative Positive" loading="lazy" src="../images/photos/negative positive.jpg"/>
+<p class="work-title">Negative Positive</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/noveau doll collection.jpg" data-title="Noveau Doll Collection" type="button">
+<img alt="Noveau Doll Collection" loading="lazy" src="../images/photos/noveau doll collection.jpg"/>
+<p class="work-title">Noveau Doll Collection</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/one plus two.jpg" data-title="One Plus Two" type="button">
+<img alt="One Plus Two" loading="lazy" src="../images/photos/one plus two.jpg"/>
+<p class="work-title">One Plus Two</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/open house.jpg" data-title="Open House" type="button">
+<img alt="Open House" loading="lazy" src="../images/photos/open house.jpg"/>
+<p class="work-title">Open House</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/pamela.jpg" data-title="Pamela" type="button">
+<img alt="Pamela" loading="lazy" src="../images/photos/pamela.jpg"/>
+<p class="work-title">Pamela</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/patrons at a dive bar in dallas.jpg" data-title="Patrons at a Dive Bar in Dallas" type="button">
+<img alt="Patrons at a Dive Bar in Dallas" loading="lazy" src="../images/photos/patrons at a dive bar in dallas.jpg"/>
+<p class="work-title">Patrons at a Dive Bar in Dallas</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/peds pretending.jpg" data-title="Peds Pretending" type="button">
+<img alt="Peds Pretending" loading="lazy" src="../images/photos/peds pretending.jpg"/>
+<p class="work-title">Peds Pretending</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/perspective.jpg" data-title="Perspective" type="button">
+<img alt="Perspective" loading="lazy" src="../images/photos/perspective.jpg"/>
+<p class="work-title">Perspective</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/pet bear.jpg" data-title="Pet Bear" type="button">
+<img alt="Pet Bear" loading="lazy" src="../images/photos/pet bear.jpg"/>
+<p class="work-title">Pet Bear</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/play date with death.jpg" data-title="Play Date with Death" type="button">
+<img alt="Play Date with Death" loading="lazy" src="../images/photos/play date with death.jpg"/>
+<p class="work-title">Play Date with Death</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/reface.jpg" data-title="Reface" type="button">
+<img alt="Reface" loading="lazy" src="../images/photos/reface.jpg"/>
+<p class="work-title">Reface</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/refacement girl.jpg" data-title="Refacement Girl" type="button">
+<img alt="Refacement Girl" loading="lazy" src="../images/photos/refacement girl.jpg"/>
+<p class="work-title">Refacement Girl</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/reliable reality.jpg" data-title="Reliable Reality" type="button">
+<img alt="Reliable Reality" loading="lazy" src="../images/photos/reliable reality.jpg"/>
+<p class="work-title">Reliable Reality</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/ron with hand-drawn cutouts.jpg" data-title="Ron with Hand-Drawn Cutouts" type="button">
+<img alt="Ron with Hand-Drawn Cutouts" loading="lazy" src="../images/photos/ron with hand-drawn cutouts.jpg"/>
+<p class="work-title">Ron with Hand-Drawn Cutouts</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/ron.jpg" data-title="Ron" type="button">
+<img alt="Ron" loading="lazy" src="../images/photos/ron.jpg"/>
+<p class="work-title">Ron</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/self portrait.jpg" data-title="Self Portrait" type="button">
+<img alt="Self Portrait" loading="lazy" src="../images/photos/self portrait.jpg"/>
+<p class="work-title">Self Portrait</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/shaking hands with an ancestor.jpg" data-title="Shaking Hands with an Ancestor" type="button">
+<img alt="Shaking Hands with an Ancestor" loading="lazy" src="../images/photos/shaking hands with an ancestor.jpg"/>
+<p class="work-title">Shaking Hands with an Ancestor</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/shawn.jpg" data-title="Shawn" type="button">
+<img alt="Shawn" loading="lazy" src="../images/photos/shawn.jpg"/>
+<p class="work-title">Shawn</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/sideshow exit.jpg" data-title="Sideshow Exit" type="button">
+<img alt="Sideshow Exit" loading="lazy" src="../images/photos/sideshow exit.jpg"/>
+<p class="work-title">Sideshow Exit</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/simon is.jpg" data-title="Simon Is" type="button">
+<img alt="Simon Is" loading="lazy" src="../images/photos/simon is.jpg"/>
+<p class="work-title">Simon Is</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/surviving another afterlife.jpg" data-title="Surviving Another Afterlife" type="button">
+<img alt="Surviving Another Afterlife" loading="lazy" src="../images/photos/surviving another afterlife.jpg"/>
+<p class="work-title">Surviving Another Afterlife</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/sutcliffs on the roof.jpg" data-title="Sutcliffs on the Roof" type="button">
+<img alt="Sutcliffs on the Roof" loading="lazy" src="../images/photos/sutcliffs on the roof.jpg"/>
+<p class="work-title">Sutcliffs on the Roof</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/tarssa.jpg" data-title="Tarssa" type="button">
+<img alt="Tarssa" loading="lazy" src="../images/photos/tarssa.jpg"/>
+<p class="work-title">Tarssa</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/the clown's daughter 2.jpg" data-title="The Clown's Daughter 2" type="button">
+<img alt="The Clown's Daughter 2" loading="lazy" src="../images/photos/the clown's daughter 2.jpg"/>
+<p class="work-title">The Clown's Daughter 2</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/the clown's daughter.jpg" data-title="The Clown's Daughter" type="button">
+<img alt="The Clown's Daughter" loading="lazy" src="../images/photos/the clown's daughter.jpg"/>
+<p class="work-title">The Clown's Daughter</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/the horse's hallucination.jpg" data-title="The Horse's Hallucination" type="button">
+<img alt="The Horse's Hallucination" loading="lazy" src="../images/photos/the horse's hallucination.jpg"/>
+<p class="work-title">The Horse's Hallucination</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/the little drummer boy.jpg" data-title="The Little Drummer Boy" type="button">
+<img alt="The Little Drummer Boy" loading="lazy" src="../images/photos/the little drummer boy.jpg"/>
+<p class="work-title">The Little Drummer Boy</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/the midway.jpg" data-title="The Midway" type="button">
+<img alt="The Midway" loading="lazy" src="../images/photos/the midway.jpg"/>
+<p class="work-title">The Midway</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/the proposal.jpg" data-title="The Proposal" type="button">
+<img alt="The Proposal" loading="lazy" src="../images/photos/the proposal.jpg"/>
+<p class="work-title">The Proposal</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/third wheel.jpg" data-title="Third Wheel" type="button">
+<img alt="Third Wheel" loading="lazy" src="../images/photos/third wheel.jpg"/>
+<p class="work-title">Third Wheel</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/ticket takers for giant snakes.jpg" data-title="Ticket Takers for Giant Snakes" type="button">
+<img alt="Ticket Takers for Giant Snakes" loading="lazy" src="../images/photos/ticket takers for giant snakes.jpg"/>
+<p class="work-title">Ticket Takers for Giant Snakes</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/tiled room 1.jpg" data-title="Tiled Room 1" type="button">
+<img alt="Tiled Room 1" loading="lazy" src="../images/photos/tiled room 1.jpg"/>
+<p class="work-title">Tiled Room 1</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/tiled room 2.jpg" data-title="Tiled Room 2" type="button">
+<img alt="Tiled Room 2" loading="lazy" src="../images/photos/tiled room 2.jpg"/>
+<p class="work-title">Tiled Room 2</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/tiled room 3.jpg" data-title="Tiled Room 3" type="button">
+<img alt="Tiled Room 3" loading="lazy" src="../images/photos/tiled room 3.jpg"/>
+<p class="work-title">Tiled Room 3</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/tiled room 4.jpg" data-title="Tiled Room 4" type="button">
+<img alt="Tiled Room 4" loading="lazy" src="../images/photos/tiled room 4.jpg"/>
+<p class="work-title">Tiled Room 4</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/tiled room with ron.jpg" data-title="Tiled Room with Ron" type="button">
+<img alt="Tiled Room with Ron" loading="lazy" src="../images/photos/tiled room with ron.jpg"/>
+<p class="work-title">Tiled Room with Ron</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/tiled room.jpg" data-title="Tiled Room" type="button">
+<img alt="Tiled Room" loading="lazy" src="../images/photos/tiled room.jpg"/>
+<p class="work-title">Tiled Room</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/tired and hungry.jpg" data-title="Tired and Hungry" type="button">
+<img alt="Tired and Hungry" loading="lazy" src="../images/photos/tired and hungry.jpg"/>
+<p class="work-title">Tired and Hungry</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/two-headed baby.jpg" data-title="Two-Headed Baby" type="button">
+<img alt="Two-Headed Baby" loading="lazy" src="../images/photos/two-headed baby.jpg"/>
+<p class="work-title">Two-Headed Baby</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/tying the picture together.jpg" data-title="Tying the Picture Together" type="button">
+<img alt="Tying the Picture Together" loading="lazy" src="../images/photos/tying the picture together.jpg"/>
+<p class="work-title">Tying the Picture Together</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/wall flower.jpg" data-title="Wall Flower" type="button">
+<img alt="Wall Flower" loading="lazy" src="../images/photos/wall flower.jpg"/>
+<p class="work-title">Wall Flower</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/who owns america.jpg" data-title="Who Owns America" type="button">
+<img alt="Who Owns America" loading="lazy" src="../images/photos/who owns america.jpg"/>
+<p class="work-title">Who Owns America</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/window reflection.jpg" data-title="Window Reflection" type="button">
+<img alt="Window Reflection" loading="lazy" src="../images/photos/window reflection.jpg"/>
+<p class="work-title">Window Reflection</p>
+</button>
+<button class="gallery-item" data-full="../images/photos/window shopping.jpg" data-title="Window Shopping" type="button">
+<img alt="Window Shopping" loading="lazy" src="../images/photos/window shopping.jpg"/>
+<p class="work-title">Window Shopping</p>
+</button>
+</section>
+</main>
+<footer class="r4-standard-footer">Published via GitHub Pages<br/>for long-term public access.</footer>
+</div>
+<div aria-hidden="true" class="lightbox" id="lightbox">
+<div class="lightbox-inner">
+<button aria-label="Close enlarged image" class="lightbox-close" type="button">×</button>
+<img alt="" id="lightbox-image" src=""/>
+<p class="lightbox-caption" id="lightbox-caption"></p>
+</div>
+</div>
+<script>
     const items = document.querySelectorAll('.gallery-item');
     const lightbox = document.getElementById('lightbox');
     const lightboxImage = document.getElementById('lightbox-image');
@@ -980,8 +869,5 @@ body .footer-pill:focus {
       }
     });
   </script>
-
 </body>
 </html>
-
-
