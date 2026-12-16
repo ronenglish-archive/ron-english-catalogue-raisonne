@@ -29151,23 +29151,7 @@
       "search_text": "comic sunflower variant 39 re 011545 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque comic sunflower html",
       "search_id": "RE011545"
     },
-    {
-      "title": "Comic Sunflower - Variant 4",
-      "work_id": "RE-011510",
-      "work_ids": [
-        "RE-011510"
-      ],
-      "work_id_status": "valid",
-      "section": "Warholesque",
-      "category": "Warholesque",
-      "series": "Warholesque",
-      "year": "2010",
-      "url": "https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Comic-Sunflower.html",
-      "repository": "ron-english-warholesque",
-      "path": "paintings/Warholesque/Warholesque-Comic-Sunflower.html",
-      "search_text": "comic sunflower variant 4 re 011510 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque comic sunflower html",
-      "search_id": "RE011510"
-    },
+    {"title":"Comic Sunflower - Variant 4","work_id":"RE-011510","work_ids":["RE-011510"],"work_id_status":"valid","section":"Warholesque","category":"Warholesque","series":"Warholesque","year":"2010","url":"https://ronenglish-archive.github.io/ron-english-warholesque/paintings/Warholesque/Warholesque-Comic-Sunflower-Variant-4.html","repository":"ron-english-warholesque","path":"paintings/Warholesque/Warholesque-Comic-Sunflower-Variant-4.html","search_text":"comic sunflower variant 4 re 011510 warholesque warholesque warholesque 2010 https ronenglish archive github io ron english warholesque paintings warholesque warholesque comic sunflower variant 4 html","search_id":"RE011510"},
     {
       "title": "Comic Sunflower - Variant 40",
       "work_id": "RE-011546",
@@ -45489,24 +45473,7 @@
       "search_text": "falla early version re 013247 re 013247 sketches drawings sheep https ronenglish archive github io ron english sketches animals sketches sheep entries re 013247 falla early version html",
       "search_id": "RE013247RE013247"
     },
-    {
-      "title": "Falla Sheep at the Babel Chapel",
-      "work_id": "RE-001635",
-      "work_ids": [
-        "RE-001635"
-      ],
-      "work_id_status": "valid",
-      "section": "Paintings",
-      "category": "Paintings",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "2022",
-      "url": "https://ronenglish-archive.github.io/ron-english-paintings-2020s/detail/paintings/2020s/2022/Falla-Sheep-at-the-Babel-Chapel.html",
-      "repository": "ron-english-paintings-2020s",
-      "path": "detail/paintings/2020s/2022/Falla-Sheep-at-the-Babel-Chapel.html",
-      "search_text": "falla sheep at the babel chapel re 001635 re 001635 paintings paintings 2022 https ronenglish archive github io ron english paintings 2020s detail paintings 2020s 2022 falla sheep at the babel chapel html",
-      "search_id": "RE001635RE001635"
-    },
+    {"title":"Falla Sheep at the Babel Chapel","work_id":"RE-001635","work_ids":["RE-001635"],"work_id_status":"valid","section":"Paintings","category":"Paintings","series":"","hierarchy_source":"live_logical_navigation","year":"2013","url":"https://ronenglish-archive.github.io/ron-english-paintings-2020s/detail/paintings/2020s/2022/Falla-Sheep-at-the-Babel-Chapel.html","repository":"ron-english-paintings-2020s","path":"detail/paintings/2020s/2022/Falla-Sheep-at-the-Babel-Chapel.html","search_text":"falla sheep at the babel chapel re 001635 re 001635 paintings paintings 2013 https ronenglish archive github io ron english paintings 2020s detail paintings 2020s 2022 falla sheep at the babel chapel html","search_id":"RE001635RE001635"},
     {
       "title": "Falla Sheep Cute",
       "work_id": "RE-012718",
@@ -254717,24 +254684,7 @@
       "search_text": "orion sitting re 014240 re 014240 sketches drawings aliens alien characters https ronenglish archive github io ron english sketches aliens sketches aliens orion sitting html",
       "search_id": "RE014240RE014240"
     },
-    {
-      "title": "Orion the Obese Alien",
-      "work_id": "RE-001137",
-      "work_ids": [
-        "RE-001137"
-      ],
-      "work_id_status": "valid",
-      "section": "Paintings",
-      "category": "Paintings",
-      "series": "",
-      "hierarchy_source": "live_logical_navigation",
-      "year": "2012",
-      "url": "https://ronenglish-archive.github.io/ron-english-paintings-2010s/detail/paintings/2010s/2012/Orion-the-Obese-Alien.html",
-      "repository": "ron-english-paintings-2010s",
-      "path": "detail/paintings/2010s/2012/Orion-the-Obese-Alien.html",
-      "search_text": "orion the obese alien re 001137 re 001137 paintings paintings 2012 https ronenglish archive github io ron english paintings 2010s detail paintings 2010s 2012 orion the obese alien html",
-      "search_id": "RE001137RE001137"
-    },
+    {"title":"Orion the Obese Alien","work_id":"RE-001137","work_ids":["RE-001137"],"work_id_status":"valid","section":"Paintings","category":"Paintings","series":"","hierarchy_source":"live_logical_navigation","year":"2011","url":"https://ronenglish-archive.github.io/ron-english-paintings-2010s/detail/paintings/2010s/2012/Orion-the-Obese-Alien.html","repository":"ron-english-paintings-2010s","path":"detail/paintings/2010s/2012/Orion-the-Obese-Alien.html","search_text":"orion the obese alien re 001137 re 001137 paintings paintings 2011 https ronenglish archive github io ron english paintings 2010s detail paintings 2010s 2012 orion the obese alien html","search_id":"RE001137RE001137"},
     {
       "title": "Orion the Obese Alien",
       "work_id": "RE-013558",
